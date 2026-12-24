@@ -1,0 +1,39 @@
+{
+ "input": "34663220.mp4",
+ "frames": 700,
+ "wall_s": 5.02,
+ "fps_end_to_end": 139.5,
+ "overlay_ms_per_frame": 3.58,
+ "alerts": 1,
+ "cmd": "/home/qimsdk/smoke-fire/scripts/smoke_app.py --input test-data/clips/34663220.mp4 --output results/eval/runs/34663220/out.mp4 --events results/eval/runs/34663220 --model models/dfire_s640/dfire_s640_w8a8.tflite",
+ "model": "dfire_s640_w8a8.tflite",
+ "rule": {
+  "fire_conf": 0.35,
+  "smoke_conf": 0.35,
+  "fire_s": 3.0,
+  "smoke_s": 5.0,
+  "min_fraction": 0.7,
+  "clear_s": 10.0,
+  "min_overlap": 0.25,
+  "zones": {
+   "Whole view": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  }
+ }
+}

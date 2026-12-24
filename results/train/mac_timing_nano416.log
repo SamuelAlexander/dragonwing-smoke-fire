@@ -1,0 +1,10 @@
+2026-12-10 11:24:04 cmd: python scripts/train.py --size nano --input 416 --epochs 1 --no-aug-epochs 0 --max-iters 100 --out runs/timing_nano416
+2026-12-10 11:24:04 torch 2.15.0 device mps; COCO weights: 636/642 tensors
+2026-12-10 11:24:06 15499 train images, batch 16, 969 iters/epoch
+2026-12-10 11:25:18 ep 1/1 it 1/969 loss 11.665 iou 2.697 obj 6.476 cls 2.491 lr 2.66e-09 data 1694ms step 27628ms epoch eta 473.1min size (416, 416)
+2026-12-10 11:25:42 ep 1/1 it 20/969 loss 13.052 iou 2.697 obj 8.380 cls 1.975 lr 1.07e-06 data 308ms step 2368ms epoch eta 42.4min size (480, 480)
+2026-12-10 11:26:17 ep 1/1 it 40/969 loss 11.217 iou 3.082 obj 6.178 cls 1.957 lr 4.26e-06 data 368ms step 1834ms epoch eta 34.1min size (352, 352)
+2026-12-10 11:26:47 ep 1/1 it 60/969 loss 12.621 iou 3.733 obj 7.648 cls 1.239 lr 9.59e-06 data 310ms step 1658ms epoch eta 29.8min size (320, 320)
+2026-12-10 11:27:24 ep 1/1 it 80/969 loss 11.005 iou 3.535 obj 5.960 cls 1.509 lr 1.70e-05 data 316ms step 1626ms epoch eta 28.8min size (320, 320)
+2026-12-10 11:28:30 ep 1/1 it 100/969 loss 8.491 iou 3.223 obj 4.259 cls 1.009 lr 2.66e-05 data 353ms step 1862ms epoch eta 32.1min size (320, 320)
+2026-12-10 11:28:30 timing stop: 100 iters, mean step 1.862s, mean data wait 0.353s, projected epoch 35.8 min

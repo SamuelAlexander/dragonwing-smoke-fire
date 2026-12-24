@@ -1,0 +1,4 @@
+command: ls -l dfire_yolo_20261016.zip; shasum -a 256 dfire_yolo_20261016.zip (in ~/Datasets/d-fire)
+3135725922 bytes
+2.9G
+a128a072a0b17dc538c4c6660053fa37a5c29bbf6aef1c3b93885127adf51663

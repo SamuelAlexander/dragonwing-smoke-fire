@@ -1,0 +1,13 @@
+{
+ "model": "dfire_s640_w8a8.tflite",
+ "images": 20,
+ "conf": 0.3,
+ "nms": 0.5,
+ "cpu": 34,
+ "npu": 35,
+ "matched": 34,
+ "mean_iou": 0.9437,
+ "min_iou": 0.5556,
+ "max_score_diff": 0.0953,
+ "cmd": "scripts/board/npu_vs_cpu.py compare --model models/dfire_s640/dfire_s640_w8a8.tflite --labels models/labels.json --work runs/npu_vs_cpu_s640 --out results/npu_vs_cpu"
+}

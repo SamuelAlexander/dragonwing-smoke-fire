@@ -1,0 +1,6 @@
+command: .venv/bin/python scripts/export_aihub.py runs/s640/best.pth --out models/dfire_s640 --check
+images: the first two D-Fire test images with smoke, then with fire (scripts/export_aihub.py check_images)
+check on AoF06978.jpg: max box diff 0.0015 px, max score diff 0.000002, class agreement 1.0000, top score 0.745
+check on AoF07618.jpg: max box diff 0.0017 px, max score diff 0.000001, class agreement 1.0000, top score 0.769
+check on AoF07718.jpg: max box diff 0.0012 px, max score diff 0.000003, class agreement 1.0000, top score 0.875
+check on AoF07719.jpg: max box diff 0.0015 px, max score diff 0.000001, class agreement 1.0000, top score 0.882

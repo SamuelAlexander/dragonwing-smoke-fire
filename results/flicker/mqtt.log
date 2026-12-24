@@ -1,0 +1,48 @@
+smokefire/cam-01/status {"camera": "CAM 01", "t": 0.07, "zones": [{"name": "Whole view", "state": "clear", "cause": null, "secs": 0.0}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 1.1, "zones": [{"name": "Whole view", "state": "clear", "cause": null, "secs": 0.0}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 2.1, "zones": [{"name": "Whole view", "state": "clear", "cause": null, "secs": 0.0}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 3.1, "zones": [{"name": "Whole view", "state": "clear", "cause": null, "secs": 0.0}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 4.13, "zones": [{"name": "Whole view", "state": "clear", "cause": null, "secs": 0.0}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 5.13, "zones": [{"name": "Whole view", "state": "clear", "cause": null, "secs": 0.0}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 6.13, "zones": [{"name": "Whole view", "state": "clear", "cause": null, "secs": 0.0}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 7.13, "zones": [{"name": "Whole view", "state": "clear", "cause": null, "secs": 0.0}]}
+smokefire/cam-01/events {"event": "suspect", "zone": "Whole view", "t": 8.067, "episode_start": 8.067, "duration_s": 0.0, "peak": {"fire": 0.806, "smoke": 0.77}, "boxes": [{"label": "fire", "score": 0.806, "box": [0.4224, 0.8344, 0.1173, 0.0834]}, {"label": "fire", "score": 0.693, "box": [0.5515, 0.9282, 0.0411, 0.0521]}, {"label": "fire", "score": 0.597, "box": [0.1701, 0.5215, 0.1173, 0.2399]}, {"label": "fire", "score": 0.55, "box": [0.3403, 0.7822, 0.0528, 0.0521]}, {"label": "fire", "score": 0.414, "box": [0.2581, 0.7196, 0.0235, 0.0209]}, {"label": "smoke", "score": 0.77, "box": [0.1701, 0.0313, 0.7685, 0.8552]}], "source": "flicker_test.mp4", "camera": "CAM 01", "frame": 241}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 8.17, "zones": [{"name": "Whole view", "state": "counting", "cause": "fire", "secs": 0.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 9.17, "zones": [{"name": "Whole view", "state": "counting", "cause": "fire", "secs": 1.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 10.17, "zones": [{"name": "Whole view", "state": "counting", "cause": "fire", "secs": 2.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 11.17, "zones": [{"name": "Whole view", "state": "counting", "cause": "fire", "secs": 3.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 12.17, "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "secs": 4.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 13.17, "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "secs": 5.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 14.17, "zones": [{"name": "Whole view", "state": "counting", "cause": "fire", "secs": 6.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 15.17, "zones": [{"name": "Whole view", "state": "counting", "cause": "fire", "secs": 7.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 16.17, "zones": [{"name": "Whole view", "state": "counting", "cause": "fire", "secs": 8.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 17.17, "zones": [{"name": "Whole view", "state": "counting", "cause": "fire", "secs": 9.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 18.17, "zones": [{"name": "Whole view", "state": "counting", "cause": "fire", "secs": 10.1}]}
+smokefire/cam-01/events {"event": "dismissed", "zone": "Whole view", "t": 19.033, "episode_start": 8.067, "duration_s": 10.97, "peak": {"fire": 0.821, "smoke": 0.795}, "boxes": [], "source": "flicker_test.mp4", "camera": "CAM 01", "frame": 570}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 19.17, "zones": [{"name": "Whole view", "state": "clear", "cause": null, "secs": 0.0}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 20.17, "zones": [{"name": "Whole view", "state": "clear", "cause": null, "secs": 0.0}]}
+smokefire/cam-01/events {"event": "suspect", "zone": "Whole view", "t": 21.1, "episode_start": 21.1, "duration_s": 0.0, "peak": {"fire": 0.711, "smoke": 0.784}, "boxes": [{"label": "fire", "score": 0.711, "box": [0.1584, 0.511, 0.1232, 0.2399]}, {"label": "fire", "score": 0.66, "box": [0.4224, 0.8239, 0.1115, 0.1043]}, {"label": "fire", "score": 0.63, "box": [0.5397, 0.9178, 0.0587, 0.0626]}, {"label": "smoke", "score": 0.784, "box": [0.1408, 0.0313, 0.8213, 0.8552]}], "source": "flicker_test.mp4", "camera": "CAM 01", "frame": 632}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 21.17, "zones": [{"name": "Whole view", "state": "counting", "cause": "fire", "secs": 0.07}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 22.17, "zones": [{"name": "Whole view", "state": "counting", "cause": "fire", "secs": 1.07}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 23.17, "zones": [{"name": "Whole view", "state": "counting", "cause": "fire", "secs": 2.07}]}
+smokefire/cam-01/events {"event": "alert", "zone": "Whole view", "t": 24.1, "episode_start": 21.1, "duration_s": 3.0, "peak": {"fire": 0.759, "smoke": 0.799}, "boxes": [{"label": "fire", "score": 0.564, "box": [0.4224, 0.8552, 0.0763, 0.0417]}, {"label": "fire", "score": 0.517, "box": [0.2171, 0.7196, 0.0469, 0.0521]}, {"label": "fire", "score": 0.513, "box": [0.5104, 0.9074, 0.0763, 0.073]}, {"label": "smoke", "score": 0.568, "box": [0.1173, 0.0209, 0.8389, 0.9074]}], "cause": "fire", "fraction": 1.0, "source": "flicker_test.mp4", "camera": "CAM 01", "frame": 722}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 24.17, "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "secs": 3.07}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 25.17, "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "secs": 4.07}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 26.17, "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "secs": 5.07}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 27.17, "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "secs": 6.07}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 28.17, "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "secs": 7.07}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 29.17, "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "secs": 8.07}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 30.17, "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "secs": 9.07}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 31.17, "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "secs": 10.07}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 32.2, "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "secs": 11.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 33.2, "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "secs": 12.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 34.2, "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "secs": 13.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 35.2, "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "secs": 14.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 36.2, "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "secs": 15.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 37.2, "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "secs": 16.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 38.2, "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "secs": 17.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 39.2, "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "secs": 18.1}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 40.2, "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "secs": 19.1}]}
+smokefire/cam-01/events {"event": "clear", "zone": "Whole view", "t": 41.067, "episode_start": 21.1, "duration_s": 19.97, "peak": {"fire": 0.81, "smoke": 0.836}, "boxes": [], "source": "flicker_test.mp4", "camera": "CAM 01", "frame": 1231}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 41.2, "zones": [{"name": "Whole view", "state": "clear", "cause": null, "secs": 0.0}]}
+smokefire/cam-01/status {"camera": "CAM 01", "t": 42.2, "zones": [{"name": "Whole view", "state": "clear", "cause": null, "secs": 0.0}]}

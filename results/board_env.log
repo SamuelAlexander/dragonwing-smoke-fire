@@ -1,0 +1,22 @@
+# IQ-9075 software versions, 2026-12-10 19:20 WIB, from these commands on the board:
+# head -3 venv/pyvenv.cfg; venv/bin/python --version; venv/bin/pip list | grep -i -E "litert|numpy|pillow"
+# dpkg -l mosquitto mosquitto-clients | grep ^ii; docker images --format "{{.Repository}}:{{.Tag}} {{.Size}}" | grep qimsdk
+home = /usr/bin
+include-system-site-packages = false
+version = 3.12.3
+Python 3.12.3
+ai-edge-litert    2.4.1
+numpy             2.5.5
+pillow            13.0.0
+mosquitto 2.0.18-1build3
+mosquitto-clients 2.0.18-1build3
+artifacts.codelinaro.org/iot-solutions-microservices/qimsdk-python:latest 3.99GB
+
+# Read again 2026-12-24 11:01 WIB. scripts/board/start_container.sh was re-run then, and once more at 11:10 with the image
+# pinned by digest; results/board_rerun/ holds the second run:
+# docker images --digests; docker inspect -f "{{.Created}} {{.Image}}" qimsdk-smoke (the container of 2026-12-10, before it was replaced);
+# in the container: grep -a -o -E "v2\.[0-9]{2}\.[0-9]+\.[0-9]+" /usr/lib/libQnnHtp.so; on the board: dpkg -l | grep qairt
+image qimsdk-python:latest sha256:92fe270aeda45040d20d500a299d0b24114beadd824bd4873cd7bb724a799f4e
+container of 2026-12-10 ran the same image, sha256:92fe270aeda45040d20d500a299d0b24114beadd824bd4873cd7bb724a799f4e
+QAIRT in the container (IMSDK runs: Step 6 NPU side, clips, end to end) v2.50.0.260828221209
+QAIRT on the board itself (scripts/board/bench.py, inference only) 2.46.0-0ubuntu1~bpo24.04.1

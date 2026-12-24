@@ -1,0 +1,14 @@
+loguru==0.8.0
+matplotlib==3.11.2
+numpy==2.2.6
+onnx==1.23.2
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+psutil==7.2.2
+pycocotools==2.0.11
+qai-hub==0.59.0
+tabulate==0.10.0
+thop==0.1.1.post2209072238
+torch==2.15.0
+torchvision==0.29.2
+tqdm==4.70.1

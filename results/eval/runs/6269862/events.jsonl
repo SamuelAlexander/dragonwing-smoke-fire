@@ -1,0 +1,1 @@
+{"event": "suspect", "zone": "Whole view", "t": 1.6, "episode_start": 1.6, "duration_s": 0.0, "peak": {"fire": 0.0, "smoke": 0.458}, "boxes": [{"label": "smoke", "score": 0.458, "box": [0.4635, 0.0417, 0.4459, 0.6362]}], "source": "6269862.mp4", "camera": "CAM 01", "frame": 39}

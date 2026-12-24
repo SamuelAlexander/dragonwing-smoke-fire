@@ -1,0 +1,2 @@
+{"event": "suspect", "zone": "Whole view", "t": 1.567, "episode_start": 1.567, "duration_s": 0.0, "peak": {"fire": 0.0, "smoke": 0.359}, "boxes": [{"label": "smoke", "score": 0.359, "box": [0.3051, 0.0209, 0.6043, 0.9387]}], "source": "27896296.mp4", "camera": "CAM 01", "frame": 46}
+{"event": "dismissed", "zone": "Whole view", "t": 16.867, "episode_start": 1.567, "duration_s": 15.3, "peak": {"fire": 0.0, "smoke": 0.744}, "boxes": [], "source": "27896296.mp4", "camera": "CAM 01", "frame": 505}

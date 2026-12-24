@@ -1,0 +1,29 @@
+{
+  "event": "alert",
+  "zone": "Whole view",
+  "t": 5.088,
+  "episode_start": 0.083,
+  "duration_s": 5.0,
+  "peak": {
+    "fire": 0.0,
+    "smoke": 0.909
+  },
+  "boxes": [
+    {
+      "label": "smoke",
+      "score": 0.843,
+      "box": [
+        0.2229,
+        0.0209,
+        0.7685,
+        0.7092
+      ]
+    }
+  ],
+  "cause": "smoke",
+  "fraction": 1.0,
+  "source": "4028453.mp4",
+  "camera": "CAM 01",
+  "frame": 121,
+  "snapshot": "alert_01_smoke_whole-view.jpg"
+}

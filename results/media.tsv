@@ -1,0 +1,10 @@
+# Media durations and sizes (MB and KB are 1024-based, rounded), for the launch kit's numbers. Made with, on each file:
+#   ffprobe -v error -show_entries format=duration,size -of csv=p=0 FILE
+smoke-fire-launch-16x9.mp4	54.0 s	32 MB
+smoke-fire-launch-4x3.mp4	54.0 s	25 MB
+smoke-fire-launch-4x5.mp4	54.0 s	18 MB
+smoke-fire-launch-9x16.mp4	54.0 s	18 MB
+catches-4x3.mp4	18.1 s	15 MB
+fools-4x3.mp4	18.1 s	11 MB
+walkthrough-4x3.mp4	28.7 s	9 MB
+social-preview.png	568 KB

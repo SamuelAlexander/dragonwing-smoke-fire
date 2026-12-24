@@ -1,0 +1,359 @@
+{
+ "rule_overrides": [
+  "fire_alone_s=8",
+  "smoke_alone_s=10"
+ ],
+ "positives": 13,
+ "positives_alerted": 12,
+ "bait": 16,
+ "bait_false_alerts": 2,
+ "clips": [
+  {
+   "id": "10029955",
+   "kind": "fire",
+   "category": "building",
+   "title": "Aerial View on Burning Building on Field",
+   "frames": 869,
+   "alerts": 1,
+   "first_alert_s": 3.0,
+   "causes": [
+    "fire"
+   ],
+   "dismissed": 0
+  },
+  {
+   "id": "10256007",
+   "kind": "bait",
+   "category": "lights",
+   "title": "Cars Passing By at Night",
+   "frames": 319,
+   "alerts": 0,
+   "first_alert_s": null,
+   "causes": [],
+   "dismissed": 0
+  },
+  {
+   "id": "14106695",
+   "kind": "bait",
+   "category": "red-clothing",
+   "title": "Man Wearing a Red Jacket",
+   "frames": 480,
+   "alerts": 0,
+   "first_alert_s": null,
+   "causes": [],
+   "dismissed": 0
+  },
+  {
+   "id": "15184523",
+   "kind": "fire",
+   "category": "small",
+   "title": "Footage of Grass Burning",
+   "frames": 408,
+   "alerts": 1,
+   "first_alert_s": 3.0,
+   "causes": [
+    "fire"
+   ],
+   "dismissed": 0
+  },
+  {
+   "id": "15184525",
+   "kind": "smoke",
+   "category": "wildfire",
+   "title": "Wildfire Near the Houses",
+   "frames": 360,
+   "alerts": 1,
+   "first_alert_s": 10.01,
+   "causes": [
+    "smoke"
+   ],
+   "dismissed": 0
+  },
+  {
+   "id": "2004881",
+   "kind": "bait",
+   "category": "orange",
+   "title": "Lava Lamp",
+   "frames": 492,
+   "alerts": 0,
+   "first_alert_s": null,
+   "causes": [],
+   "dismissed": 1
+  },
+  {
+   "id": "27896296",
+   "kind": "bait",
+   "category": "clouds",
+   "title": "Clouds Timelapse",
+   "frames": 810,
+   "alerts": 0,
+   "first_alert_s": null,
+   "causes": [],
+   "dismissed": 1
+  },
+  {
+   "id": "29702250",
+   "kind": "smoke",
+   "category": "wildfire",
+   "title": "Forest Fire Smoke Rising Over Tree Canopy",
+   "frames": 264,
+   "alerts": 1,
+   "first_alert_s": 5.0,
+   "causes": [
+    "smoke"
+   ],
+   "dismissed": 0
+  },
+  {
+   "id": "31794185",
+   "kind": "bait",
+   "category": "dust",
+   "title": "Dust Rising in Abandoned Warehouse",
+   "frames": 384,
+   "alerts": 0,
+   "first_alert_s": null,
+   "causes": [],
+   "dismissed": 0
+  },
+  {
+   "id": "32243438",
+   "kind": "sparks",
+   "category": "welding",
+   "title": "Industrial Welding at Night with Sparks",
+   "frames": 350,
+   "alerts": 0,
+   "first_alert_s": null,
+   "causes": [],
+   "dismissed": 0
+  },
+  {
+   "id": "34576404",
+   "kind": "smoke",
+   "category": "small",
+   "title": "Outdoor Smoking Pile in Green Field",
+   "frames": 600,
+   "alerts": 0,
+   "first_alert_s": null,
+   "causes": [],
+   "dismissed": 0
+  },
+  {
+   "id": "34663220",
+   "kind": "bait",
+   "category": "fog",
+   "title": "Foggy Countryside with Farmhouse",
+   "frames": 700,
+   "alerts": 0,
+   "first_alert_s": null,
+   "causes": [],
+   "dismissed": 1
+  },
+  {
+   "id": "3592541",
+   "kind": "bait",
+   "category": "sunset",
+   "title": "The Colors Of Sunset In The Horizon",
+   "frames": 250,
+   "alerts": 0,
+   "first_alert_s": null,
+   "causes": [],
+   "dismissed": 0
+  },
+  {
+   "id": "39181393",
+   "kind": "smoke",
+   "category": "plume",
+   "title": "Dramatic Cityscape with Rising Smoke Cloud",
+   "frames": 864,
+   "alerts": 1,
+   "first_alert_s": 10.01,
+   "causes": [
+    "smoke"
+   ],
+   "dismissed": 0
+  },
+  {
+   "id": "4028453",
+   "kind": "smoke",
+   "category": "plume",
+   "title": "Time Lapse of Black Smoke above Leafless Trees",
+   "frames": 718,
+   "alerts": 1,
+   "first_alert_s": 10.01,
+   "causes": [
+    "smoke"
+   ],
+   "dismissed": 0
+  },
+  {
+   "id": "41024231",
+   "kind": "bait",
+   "category": "steam",
+   "title": "Steam Rising from Outdoor Stone Structure",
+   "frames": 450,
+   "alerts": 1,
+   "first_alert_s": 10.0,
+   "causes": [
+    "smoke"
+   ],
+   "dismissed": 0
+  },
+  {
+   "id": "4116863",
+   "kind": "fire",
+   "category": "building",
+   "title": "A Burning Apartment",
+   "frames": 203,
+   "alerts": 1,
+   "first_alert_s": 3.0,
+   "causes": [
+    "fire"
+   ],
+   "dismissed": 0
+  },
+  {
+   "id": "41196020",
+   "kind": "smoke",
+   "category": "building",
+   "title": "Firefighter Response at Lufkin Resale Store Fire",
+   "frames": 390,
+   "alerts": 1,
+   "first_alert_s": 3.0,
+   "causes": [
+    "fire"
+   ],
+   "dismissed": 0
+  },
+  {
+   "id": "41456712",
+   "kind": "fire",
+   "category": "building",
+   "title": "Emergency Response to Building Fire Scene",
+   "frames": 270,
+   "alerts": 1,
+   "first_alert_s": 3.0,
+   "causes": [
+    "fire"
+   ],
+   "dismissed": 0
+  },
+  {
+   "id": "4208220",
+   "kind": "bait",
+   "category": "lights",
+   "title": "Flashing Orange Light Of A Traffic Lights",
+   "frames": 504,
+   "alerts": 0,
+   "first_alert_s": null,
+   "causes": [],
+   "dismissed": 0
+  },
+  {
+   "id": "4543121",
+   "kind": "bait",
+   "category": "sunset",
+   "title": "Evening Sky",
+   "frames": 300,
+   "alerts": 0,
+   "first_alert_s": null,
+   "causes": [],
+   "dismissed": 0
+  },
+  {
+   "id": "5382693",
+   "kind": "bait",
+   "category": "orange",
+   "title": "The Colors Of The Leaves In Autumm",
+   "frames": 742,
+   "alerts": 0,
+   "first_alert_s": null,
+   "causes": [],
+   "dismissed": 0
+  },
+  {
+   "id": "5423095",
+   "kind": "fire",
+   "category": "small",
+   "title": "Burning Slash Piles in the Forest",
+   "frames": 1199,
+   "alerts": 1,
+   "first_alert_s": 6.21,
+   "causes": [
+    "fire"
+   ],
+   "dismissed": 0
+  },
+  {
+   "id": "5622766",
+   "kind": "fire",
+   "category": "building",
+   "title": "Video of a House on Fire",
+   "frames": 1199,
+   "alerts": 1,
+   "first_alert_s": 3.0,
+   "causes": [
+    "fire"
+   ],
+   "dismissed": 0
+  },
+  {
+   "id": "5835662",
+   "kind": "bait",
+   "category": "steam",
+   "title": "A Steaming Kettle",
+   "frames": 200,
+   "alerts": 0,
+   "first_alert_s": null,
+   "causes": [],
+   "dismissed": 0
+  },
+  {
+   "id": "6269862",
+   "kind": "bait",
+   "category": "steam",
+   "title": "The Steam Escaping From A Pot Of Boiling Hot Water",
+   "frames": 1000,
+   "alerts": 0,
+   "first_alert_s": null,
+   "causes": [],
+   "dismissed": 0
+  },
+  {
+   "id": "6527496",
+   "kind": "bait",
+   "category": "steam",
+   "title": "Steam on Street at Night",
+   "frames": 475,
+   "alerts": 1,
+   "first_alert_s": 10.0,
+   "causes": [
+    "smoke"
+   ],
+   "dismissed": 0
+  },
+  {
+   "id": "7029584",
+   "kind": "bait",
+   "category": "fog",
+   "title": "A Foggy Road",
+   "frames": 690,
+   "alerts": 0,
+   "first_alert_s": null,
+   "causes": [],
+   "dismissed": 1
+  },
+  {
+   "id": "7533265",
+   "kind": "fire",
+   "category": "wildfire",
+   "title": "Wildfire in a Forest",
+   "frames": 447,
+   "alerts": 1,
+   "first_alert_s": 3.0,
+   "causes": [
+    "fire"
+   ],
+   "dismissed": 0
+  }
+ ]
+}

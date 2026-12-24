@@ -1,0 +1,700 @@
+{"frame": 1, "t": 0.08, "dets": [{"label": "smoke", "score": 0.564442, "box": [0.563192, 0.354603, 0.357862, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.0, "secs": 0.0}], "events": ["suspect"]}
+{"frame": 2, "t": 0.12, "dets": [{"label": "smoke", "score": 0.344529, "box": [0.557326, 0.354603, 0.316796, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.0, "secs": 0.04}], "events": []}
+{"frame": 3, "t": 0.16, "dets": [{"label": "smoke", "score": 0.480142, "box": [0.557326, 0.354603, 0.310929, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.0, "secs": 0.08}], "events": []}
+{"frame": 4, "t": 0.2, "dets": [{"label": "smoke", "score": 0.623085, "box": [0.563192, 0.354603, 0.310929, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.024, "secs": 0.12}], "events": []}
+{"frame": 5, "t": 0.24, "dets": [{"label": "smoke", "score": 0.421499, "box": [0.557326, 0.354603, 0.310929, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.032, "secs": 0.16}], "events": []}
+{"frame": 6, "t": 0.28, "dets": [{"label": "smoke", "score": 0.395842, "box": [0.569059, 0.354603, 0.305063, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.04, "secs": 0.2}], "events": []}
+{"frame": 7, "t": 0.32, "dets": [{"label": "smoke", "score": 0.524125, "box": [0.569059, 0.354603, 0.316796, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.048, "secs": 0.24}], "events": []}
+{"frame": 8, "t": 0.36, "dets": [{"label": "smoke", "score": 0.564442, "box": [0.563192, 0.354603, 0.310929, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.056, "secs": 0.28}], "events": []}
+{"frame": 9, "t": 0.4, "dets": [{"label": "smoke", "score": 0.465481, "box": [0.563192, 0.354603, 0.316796, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.064, "secs": 0.32}], "events": []}
+{"frame": 10, "t": 0.44, "dets": [{"label": "smoke", "score": 0.505799, "box": [0.557326, 0.354603, 0.340262, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.072, "secs": 0.36}], "events": []}
+{"frame": 11, "t": 0.48, "dets": [{"label": "smoke", "score": 0.491138, "box": [0.557326, 0.354603, 0.328529, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.08, "secs": 0.4}], "events": []}
+{"frame": 12, "t": 0.52, "dets": [{"label": "smoke", "score": 0.590098, "box": [0.557326, 0.354603, 0.310929, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.088, "secs": 0.44}], "events": []}
+{"frame": 13, "t": 0.56, "dets": [{"label": "smoke", "score": 0.601094, "box": [0.563192, 0.354603, 0.310929, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.096, "secs": 0.48}], "events": []}
+{"frame": 14, "t": 0.6, "dets": [{"label": "smoke", "score": 0.465481, "box": [0.545593, 0.354603, 0.351995, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.104, "secs": 0.52}], "events": []}
+{"frame": 15, "t": 0.64, "dets": [{"label": "smoke", "score": 0.641411, "box": [0.569059, 0.354603, 0.316796, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.112, "secs": 0.56}], "events": []}
+{"frame": 16, "t": 0.68, "dets": [{"label": "smoke", "score": 0.590098, "box": [0.569059, 0.354603, 0.340262, 0.354603]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.12, "secs": 0.6}], "events": []}
+{"frame": 17, "t": 0.72, "dets": [{"label": "smoke", "score": 0.465481, "box": [0.586659, 0.354603, 0.305063, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.128, "secs": 0.64}], "events": []}
+{"frame": 18, "t": 0.76, "dets": [{"label": "smoke", "score": 0.575437, "box": [0.645325, 0.354603, 0.27573, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.136, "secs": 0.68}], "events": []}
+{"frame": 19, "t": 0.8, "dets": [{"label": "smoke", "score": 0.564442, "box": [0.633591, 0.365032, 0.269863, 0.323314]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.144, "secs": 0.72}], "events": []}
+{"frame": 20, "t": 0.84, "dets": [{"label": "smoke", "score": 0.494803, "box": [0.633591, 0.354603, 0.310929, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.152, "secs": 0.76}], "events": []}
+{"frame": 21, "t": 0.88, "dets": [{"label": "smoke", "score": 0.480142, "box": [0.598392, 0.354603, 0.340262, 0.354603]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.16, "secs": 0.8}], "events": []}
+{"frame": 22, "t": 0.92, "dets": [{"label": "smoke", "score": 0.505799, "box": [0.627725, 0.354603, 0.346129, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.168, "secs": 0.84}], "events": []}
+{"frame": 23, "t": 0.96, "dets": [{"label": "smoke", "score": 0.61209, "box": [0.569059, 0.354603, 0.328529, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.176, "secs": 0.88}], "events": []}
+{"frame": 24, "t": 1.0, "dets": [{"label": "smoke", "score": 0.494803, "box": [0.557326, 0.354603, 0.328529, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.184, "secs": 0.92}], "events": []}
+{"frame": 25, "t": 1.04, "dets": [{"label": "smoke", "score": 0.505799, "box": [0.598392, 0.354603, 0.334395, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.192, "secs": 0.96}], "events": []}
+{"frame": 26, "t": 1.08, "dets": [{"label": "smoke", "score": 0.623085, "box": [0.557326, 0.344173, 0.346129, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.2, "secs": 1.0}], "events": []}
+{"frame": 27, "t": 1.12, "dets": [{"label": "smoke", "score": 0.590098, "box": [0.569059, 0.344173, 0.340262, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.208, "secs": 1.04}], "events": []}
+{"frame": 28, "t": 1.16, "dets": [{"label": "smoke", "score": 0.538785, "box": [0.533859, 0.333744, 0.387195, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.216, "secs": 1.08}], "events": []}
+{"frame": 29, "t": 1.2, "dets": [{"label": "smoke", "score": 0.472812, "box": [0.580792, 0.344173, 0.393061, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.224, "secs": 1.12}], "events": []}
+{"frame": 30, "t": 1.24, "dets": [{"label": "smoke", "score": 0.465481, "box": [0.539726, 0.333744, 0.363728, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.232, "secs": 1.16}], "events": []}
+{"frame": 31, "t": 1.28, "dets": [{"label": "smoke", "score": 0.590098, "box": [0.557326, 0.354603, 0.328529, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.24, "secs": 1.2}], "events": []}
+{"frame": 32, "t": 1.32, "dets": [{"label": "smoke", "score": 0.634081, "box": [0.563192, 0.333744, 0.328529, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.248, "secs": 1.24}], "events": []}
+{"frame": 33, "t": 1.36, "dets": [{"label": "smoke", "score": 0.670733, "box": [0.563192, 0.323314, 0.310929, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.256, "secs": 1.28}], "events": []}
+{"frame": 34, "t": 1.4, "dets": [{"label": "smoke", "score": 0.61209, "box": [0.586659, 0.333744, 0.293329, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.264, "secs": 1.32}], "events": []}
+{"frame": 35, "t": 1.44, "dets": [{"label": "smoke", "score": 0.61942, "box": [0.615992, 0.354603, 0.263996, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.272, "secs": 1.36}], "events": []}
+{"frame": 36, "t": 1.48, "dets": [{"label": "smoke", "score": 0.70372, "box": [0.580792, 0.344173, 0.299196, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.28, "secs": 1.4}], "events": []}
+{"frame": 37, "t": 1.52, "dets": [{"label": "smoke", "score": 0.736707, "box": [0.574926, 0.354603, 0.293329, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.288, "secs": 1.44}], "events": []}
+{"frame": 38, "t": 1.56, "dets": [{"label": "smoke", "score": 0.766028, "box": [0.574926, 0.333744, 0.299196, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.296, "secs": 1.48}], "events": []}
+{"frame": 39, "t": 1.6, "dets": [{"label": "smoke", "score": 0.744037, "box": [0.586659, 0.323314, 0.293329, 0.396321]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.304, "secs": 1.52}], "events": []}
+{"frame": 40, "t": 1.64, "dets": [{"label": "smoke", "score": 0.758698, "box": [0.580792, 0.323314, 0.305062, 0.396321]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.312, "secs": 1.56}], "events": []}
+{"frame": 41, "t": 1.68, "dets": [{"label": "smoke", "score": 0.722046, "box": [0.580792, 0.323314, 0.305062, 0.396321]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.32, "secs": 1.6}], "events": []}
+{"frame": 42, "t": 1.72, "dets": [{"label": "smoke", "score": 0.718381, "box": [0.569059, 0.333744, 0.316796, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.328, "secs": 1.64}], "events": []}
+{"frame": 43, "t": 1.76, "dets": [{"label": "smoke", "score": 0.747702, "box": [0.563192, 0.323314, 0.328529, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.336, "secs": 1.68}], "events": []}
+{"frame": 44, "t": 1.8, "dets": [{"label": "smoke", "score": 0.71105, "box": [0.563192, 0.333744, 0.328529, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.344, "secs": 1.72}], "events": []}
+{"frame": 45, "t": 1.84, "dets": [{"label": "smoke", "score": 0.652407, "box": [0.580792, 0.333744, 0.305062, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.352, "secs": 1.76}], "events": []}
+{"frame": 46, "t": 1.88, "dets": [{"label": "smoke", "score": 0.692724, "box": [0.580792, 0.354603, 0.305062, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.36, "secs": 1.8}], "events": []}
+{"frame": 47, "t": 1.92, "dets": [{"label": "smoke", "score": 0.678063, "box": [0.569059, 0.344173, 0.328529, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.368, "secs": 1.84}], "events": []}
+{"frame": 48, "t": 1.96, "dets": [{"label": "smoke", "score": 0.700054, "box": [0.569059, 0.354603, 0.316796, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.376, "secs": 1.88}], "events": []}
+{"frame": 49, "t": 2.0, "dets": [{"label": "smoke", "score": 0.718381, "box": [0.574926, 0.333744, 0.316796, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.384, "secs": 1.92}], "events": []}
+{"frame": 50, "t": 2.04, "dets": [{"label": "smoke", "score": 0.729376, "box": [0.574926, 0.354603, 0.316796, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.392, "secs": 1.96}], "events": []}
+{"frame": 51, "t": 2.08, "dets": [{"label": "smoke", "score": 0.747702, "box": [0.569059, 0.344173, 0.328529, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.4, "secs": 2.0}], "events": []}
+{"frame": 52, "t": 2.12, "dets": [{"label": "smoke", "score": 0.736707, "box": [0.563192, 0.344173, 0.328529, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.408, "secs": 2.04}], "events": []}
+{"frame": 53, "t": 2.16, "dets": [{"label": "smoke", "score": 0.762363, "box": [0.580792, 0.354603, 0.305062, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.416, "secs": 2.08}], "events": []}
+{"frame": 54, "t": 2.2, "dets": [{"label": "smoke", "score": 0.729376, "box": [0.574926, 0.344173, 0.316796, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.424, "secs": 2.12}], "events": []}
+{"frame": 55, "t": 2.24, "dets": [{"label": "smoke", "score": 0.729376, "box": [0.557326, 0.323314, 0.340262, 0.40675]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.432, "secs": 2.16}], "events": []}
+{"frame": 56, "t": 2.28, "dets": [{"label": "smoke", "score": 0.744037, "box": [0.563192, 0.344173, 0.328529, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.44, "secs": 2.2}], "events": []}
+{"frame": 57, "t": 2.32, "dets": [{"label": "smoke", "score": 0.71105, "box": [0.563192, 0.344173, 0.340262, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.448, "secs": 2.24}], "events": []}
+{"frame": 58, "t": 2.36, "dets": [{"label": "smoke", "score": 0.733041, "box": [0.563192, 0.344173, 0.328529, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.456, "secs": 2.28}], "events": []}
+{"frame": 59, "t": 2.4, "dets": [{"label": "smoke", "score": 0.685394, "box": [0.557326, 0.344173, 0.346129, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.464, "secs": 2.32}], "events": []}
+{"frame": 60, "t": 2.44, "dets": [{"label": "smoke", "score": 0.762363, "box": [0.563192, 0.344173, 0.340262, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.472, "secs": 2.36}], "events": []}
+{"frame": 61, "t": 2.48, "dets": [{"label": "smoke", "score": 0.773359, "box": [0.569059, 0.354603, 0.340262, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.48, "secs": 2.4}], "events": []}
+{"frame": 62, "t": 2.52, "dets": [{"label": "smoke", "score": 0.722046, "box": [0.574926, 0.333744, 0.328529, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.488, "secs": 2.44}], "events": []}
+{"frame": 63, "t": 2.56, "dets": [{"label": "smoke", "score": 0.733041, "box": [0.574926, 0.344173, 0.334395, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.496, "secs": 2.48}], "events": []}
+{"frame": 64, "t": 2.6, "dets": [{"label": "smoke", "score": 0.718381, "box": [0.557326, 0.344173, 0.357862, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.504, "secs": 2.52}], "events": []}
+{"frame": 65, "t": 2.64, "dets": [{"label": "smoke", "score": 0.71105, "box": [0.574926, 0.344173, 0.334395, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.512, "secs": 2.56}], "events": []}
+{"frame": 66, "t": 2.68, "dets": [{"label": "smoke", "score": 0.685394, "box": [0.557326, 0.344173, 0.351995, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.52, "secs": 2.6}], "events": []}
+{"frame": 67, "t": 2.72, "dets": [{"label": "smoke", "score": 0.645076, "box": [0.574926, 0.344173, 0.334395, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.528, "secs": 2.64}], "events": []}
+{"frame": 68, "t": 2.76, "dets": [{"label": "smoke", "score": 0.740372, "box": [0.563192, 0.344173, 0.346129, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.536, "secs": 2.68}], "events": []}
+{"frame": 69, "t": 2.8, "dets": [{"label": "smoke", "score": 0.740372, "box": [0.551459, 0.333744, 0.363728, 0.396321]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.544, "secs": 2.72}], "events": []}
+{"frame": 70, "t": 2.84, "dets": [{"label": "smoke", "score": 0.722046, "box": [0.557326, 0.344173, 0.357862, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.552, "secs": 2.76}], "events": []}
+{"frame": 71, "t": 2.88, "dets": [{"label": "smoke", "score": 0.722046, "box": [0.563192, 0.344173, 0.346129, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.56, "secs": 2.8}], "events": []}
+{"frame": 72, "t": 2.92, "dets": [{"label": "smoke", "score": 0.71105, "box": [0.557326, 0.344173, 0.357862, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.568, "secs": 2.84}], "events": []}
+{"frame": 73, "t": 2.96, "dets": [{"label": "smoke", "score": 0.634081, "box": [0.563192, 0.323314, 0.357862, 0.40675]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.576, "secs": 2.88}], "events": []}
+{"frame": 74, "t": 3.0, "dets": [{"label": "smoke", "score": 0.718381, "box": [0.557326, 0.344173, 0.357862, 0.385891]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.584, "secs": 2.92}], "events": []}
+{"frame": 75, "t": 3.04, "dets": [{"label": "smoke", "score": 0.718381, "box": [0.569059, 0.344173, 0.351995, 0.375462]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.592, "secs": 2.96}], "events": []}
+{"frame": 76, "t": 3.08, "dets": [{"label": "smoke", "score": 0.766028, "box": [0.563192, 0.354603, 0.363728, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.6, "secs": 3.0}], "events": []}
+{"frame": 77, "t": 3.12, "dets": [{"label": "smoke", "score": 0.722046, "box": [0.569059, 0.354603, 0.357862, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.608, "secs": 3.04}], "events": []}
+{"frame": 78, "t": 3.16, "dets": [{"label": "smoke", "score": 0.667068, "box": [0.574926, 0.354603, 0.357862, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.616, "secs": 3.08}], "events": []}
+{"frame": 79, "t": 3.2, "dets": [{"label": "smoke", "score": 0.590098, "box": [0.580792, 0.354603, 0.357862, 0.365032]}, {"label": "smoke", "score": 0.227243, "box": [0.909321, 0.469327, 0.070399, 0.114724]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.624, "secs": 3.12}], "events": []}
+{"frame": 80, "t": 3.24, "dets": [{"label": "smoke", "score": 0.601094, "box": [0.574926, 0.354603, 0.369595, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.632, "secs": 3.16}], "events": []}
+{"frame": 81, "t": 3.28, "dets": [{"label": "smoke", "score": 0.692724, "box": [0.569059, 0.354603, 0.410661, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.64, "secs": 3.2}], "events": []}
+{"frame": 82, "t": 3.32, "dets": [{"label": "smoke", "score": 0.601094, "box": [0.574926, 0.354603, 0.398928, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.648, "secs": 3.24}], "events": []}
+{"frame": 83, "t": 3.36, "dets": [{"label": "smoke", "score": 0.700054, "box": [0.574926, 0.354603, 0.398928, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.656, "secs": 3.28}], "events": []}
+{"frame": 84, "t": 3.4, "dets": [{"label": "smoke", "score": 0.700054, "box": [0.569059, 0.354603, 0.410661, 0.365032]}, {"label": "smoke", "score": 0.227243, "box": [0.915188, 0.479756, 0.064532, 0.093865]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.664, "secs": 3.32}], "events": []}
+{"frame": 85, "t": 3.44, "dets": [{"label": "smoke", "score": 0.722046, "box": [0.574926, 0.354603, 0.398928, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.672, "secs": 3.36}], "events": []}
+{"frame": 86, "t": 3.48, "dets": [{"label": "smoke", "score": 0.729376, "box": [0.574926, 0.354603, 0.398928, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.68, "secs": 3.4}], "events": []}
+{"frame": 87, "t": 3.52, "dets": [{"label": "smoke", "score": 0.729376, "box": [0.569059, 0.354603, 0.410661, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.688, "secs": 3.44}], "events": []}
+{"frame": 88, "t": 3.56, "dets": [{"label": "smoke", "score": 0.70372, "box": [0.569059, 0.354603, 0.410661, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.696, "secs": 3.48}], "events": []}
+{"frame": 89, "t": 3.6, "dets": [{"label": "smoke", "score": 0.722046, "box": [0.569059, 0.354603, 0.410661, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.704, "secs": 3.52}], "events": []}
+{"frame": 90, "t": 3.64, "dets": [{"label": "smoke", "score": 0.747702, "box": [0.586659, 0.354603, 0.387195, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.712, "secs": 3.56}], "events": []}
+{"frame": 91, "t": 3.68, "dets": [{"label": "smoke", "score": 0.652407, "box": [0.574926, 0.354603, 0.398928, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.72, "secs": 3.6}], "events": []}
+{"frame": 92, "t": 3.72, "dets": [{"label": "smoke", "score": 0.70372, "box": [0.586659, 0.354603, 0.381328, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.728, "secs": 3.64}], "events": []}
+{"frame": 93, "t": 3.76, "dets": [{"label": "smoke", "score": 0.71105, "box": [0.592525, 0.365032, 0.375462, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.736, "secs": 3.68}], "events": []}
+{"frame": 94, "t": 3.8, "dets": [{"label": "smoke", "score": 0.744037, "box": [0.580792, 0.354603, 0.393061, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.744, "secs": 3.72}], "events": []}
+{"frame": 95, "t": 3.84, "dets": [{"label": "smoke", "score": 0.740372, "box": [0.592525, 0.354603, 0.369595, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.752, "secs": 3.76}], "events": []}
+{"frame": 96, "t": 3.88, "dets": [{"label": "smoke", "score": 0.740372, "box": [0.586659, 0.354603, 0.369595, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.76, "secs": 3.8}], "events": []}
+{"frame": 97, "t": 3.92, "dets": [{"label": "smoke", "score": 0.70372, "box": [0.586659, 0.354603, 0.369595, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.768, "secs": 3.84}], "events": []}
+{"frame": 98, "t": 3.96, "dets": [{"label": "smoke", "score": 0.780689, "box": [0.574926, 0.354603, 0.387195, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.776, "secs": 3.88}], "events": []}
+{"frame": 99, "t": 4.0, "dets": [{"label": "smoke", "score": 0.766028, "box": [0.586659, 0.354603, 0.381328, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.784, "secs": 3.92}], "events": []}
+{"frame": 100, "t": 4.04, "dets": [{"label": "smoke", "score": 0.773359, "box": [0.586659, 0.354603, 0.381328, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.792, "secs": 3.96}], "events": []}
+{"frame": 101, "t": 4.08, "dets": [{"label": "smoke", "score": 0.755033, "box": [0.580792, 0.354603, 0.393061, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.8, "secs": 4.0}], "events": []}
+{"frame": 102, "t": 4.12, "dets": [{"label": "smoke", "score": 0.758698, "box": [0.592525, 0.354603, 0.369595, 0.354603]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.808, "secs": 4.04}], "events": []}
+{"frame": 103, "t": 4.16, "dets": [{"label": "smoke", "score": 0.766028, "box": [0.586659, 0.354603, 0.381328, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.816, "secs": 4.08}], "events": []}
+{"frame": 104, "t": 4.2, "dets": [{"label": "smoke", "score": 0.755033, "box": [0.586659, 0.365032, 0.381328, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.824, "secs": 4.12}], "events": []}
+{"frame": 105, "t": 4.24, "dets": [{"label": "smoke", "score": 0.729376, "box": [0.592525, 0.365032, 0.375462, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.832, "secs": 4.16}], "events": []}
+{"frame": 106, "t": 4.28, "dets": [{"label": "smoke", "score": 0.810011, "box": [0.586659, 0.365032, 0.387195, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.84, "secs": 4.2}], "events": []}
+{"frame": 107, "t": 4.32, "dets": [{"label": "smoke", "score": 0.762363, "box": [0.592525, 0.354603, 0.387195, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.848, "secs": 4.24}], "events": []}
+{"frame": 108, "t": 4.36, "dets": [{"label": "smoke", "score": 0.762363, "box": [0.592525, 0.354603, 0.381328, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.856, "secs": 4.28}], "events": []}
+{"frame": 109, "t": 4.4, "dets": [{"label": "smoke", "score": 0.755033, "box": [0.610125, 0.354603, 0.369595, 0.354603]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.864, "secs": 4.32}], "events": []}
+{"frame": 110, "t": 4.44, "dets": [{"label": "smoke", "score": 0.758698, "box": [0.592525, 0.354603, 0.387195, 0.354603]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.872, "secs": 4.36}], "events": []}
+{"frame": 111, "t": 4.48, "dets": [{"label": "smoke", "score": 0.758698, "box": [0.604258, 0.365032, 0.375462, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.88, "secs": 4.4}], "events": []}
+{"frame": 112, "t": 4.52, "dets": [{"label": "smoke", "score": 0.733041, "box": [0.592525, 0.365032, 0.393061, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.888, "secs": 4.44}], "events": []}
+{"frame": 113, "t": 4.56, "dets": [{"label": "smoke", "score": 0.762363, "box": [0.604258, 0.365032, 0.375462, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.896, "secs": 4.48}], "events": []}
+{"frame": 114, "t": 4.6, "dets": [{"label": "smoke", "score": 0.766028, "box": [0.598392, 0.365032, 0.381328, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.904, "secs": 4.52}], "events": []}
+{"frame": 115, "t": 4.64, "dets": [{"label": "smoke", "score": 0.758698, "box": [0.604258, 0.365032, 0.375462, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.912, "secs": 4.56}], "events": []}
+{"frame": 116, "t": 4.68, "dets": [{"label": "smoke", "score": 0.762363, "box": [0.604258, 0.365032, 0.369595, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.92, "secs": 4.6}], "events": []}
+{"frame": 117, "t": 4.72, "dets": [{"label": "smoke", "score": 0.766028, "box": [0.598392, 0.365032, 0.369595, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.928, "secs": 4.64}], "events": []}
+{"frame": 118, "t": 4.76, "dets": [{"label": "smoke", "score": 0.70372, "box": [0.598392, 0.365032, 0.381328, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.936, "secs": 4.68}], "events": []}
+{"frame": 119, "t": 4.8, "dets": [{"label": "smoke", "score": 0.784354, "box": [0.586659, 0.354603, 0.398928, 0.365032]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.944, "secs": 4.72}], "events": []}
+{"frame": 120, "t": 4.84, "dets": [{"label": "smoke", "score": 0.729376, "box": [0.586659, 0.365032, 0.398928, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.952, "secs": 4.76}], "events": []}
+{"frame": 121, "t": 4.88, "dets": [{"label": "smoke", "score": 0.733041, "box": [0.610125, 0.365032, 0.369595, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.96, "secs": 4.8}], "events": []}
+{"frame": 122, "t": 4.92, "dets": [{"label": "smoke", "score": 0.773359, "box": [0.598392, 0.365032, 0.387195, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.968, "secs": 4.84}], "events": []}
+{"frame": 123, "t": 4.96, "dets": [{"label": "smoke", "score": 0.780689, "box": [0.604258, 0.385891, 0.381328, 0.323314]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.976, "secs": 4.88}], "events": []}
+{"frame": 124, "t": 5.0, "dets": [{"label": "smoke", "score": 0.780689, "box": [0.598392, 0.365032, 0.387195, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.984, "secs": 4.92}], "events": []}
+{"frame": 125, "t": 5.04, "dets": [{"label": "smoke", "score": 0.766028, "box": [0.615992, 0.375462, 0.375462, 0.344173]}], "zones": [{"name": "Whole view", "state": "counting", "cause": "smoke", "progress": 0.992, "secs": 4.96}], "events": []}
+{"frame": 126, "t": 5.08, "dets": [{"label": "smoke", "score": 0.769693, "box": [0.604258, 0.375462, 0.381328, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.0}], "events": ["alert"]}
+{"frame": 127, "t": 5.12, "dets": [{"label": "smoke", "score": 0.791685, "box": [0.610125, 0.385891, 0.381328, 0.323314]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.04}], "events": []}
+{"frame": 128, "t": 5.16, "dets": [{"label": "smoke", "score": 0.758698, "box": [0.604258, 0.365032, 0.393061, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.08}], "events": []}
+{"frame": 129, "t": 5.2, "dets": [{"label": "smoke", "score": 0.714715, "box": [0.604258, 0.375462, 0.387195, 0.323314]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.12}], "events": []}
+{"frame": 130, "t": 5.24, "dets": [{"label": "smoke", "score": 0.700054, "box": [0.621858, 0.365032, 0.369595, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.16}], "events": []}
+{"frame": 131, "t": 5.28, "dets": [{"label": "smoke", "score": 0.707385, "box": [0.610125, 0.365032, 0.381328, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.2}], "events": []}
+{"frame": 132, "t": 5.32, "dets": [{"label": "smoke", "score": 0.758698, "box": [0.610125, 0.375462, 0.381328, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.24}], "events": []}
+{"frame": 133, "t": 5.36, "dets": [{"label": "smoke", "score": 0.784354, "box": [0.615992, 0.385891, 0.369595, 0.323314]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.28}], "events": []}
+{"frame": 134, "t": 5.4, "dets": [{"label": "smoke", "score": 0.791685, "box": [0.604258, 0.375462, 0.387195, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.32}], "events": []}
+{"frame": 135, "t": 5.44, "dets": [{"label": "smoke", "score": 0.777024, "box": [0.604258, 0.385891, 0.381328, 0.323314]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.36}], "events": []}
+{"frame": 136, "t": 5.48, "dets": [{"label": "smoke", "score": 0.784354, "box": [0.604258, 0.385891, 0.381328, 0.323314]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.4}], "events": []}
+{"frame": 137, "t": 5.52, "dets": [{"label": "smoke", "score": 0.806345, "box": [0.604258, 0.385891, 0.381328, 0.333744]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.44}], "events": []}
+{"frame": 138, "t": 5.56, "dets": [{"label": "smoke", "score": 0.780689, "box": [0.627725, 0.385891, 0.357862, 0.323314]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.48}], "events": []}
+{"frame": 139, "t": 5.6, "dets": [{"label": "smoke", "score": 0.766028, "box": [0.621858, 0.375462, 0.369595, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.52}], "events": []}
+{"frame": 140, "t": 5.64, "dets": [{"label": "smoke", "score": 0.744037, "box": [0.627725, 0.385891, 0.357862, 0.323314]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.56}], "events": []}
+{"frame": 141, "t": 5.68, "dets": [{"label": "smoke", "score": 0.729376, "box": [0.627725, 0.385891, 0.357862, 0.323314]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.6}], "events": []}
+{"frame": 142, "t": 5.72, "dets": [{"label": "smoke", "score": 0.784354, "box": [0.627725, 0.385891, 0.357862, 0.333744]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.64}], "events": []}
+{"frame": 143, "t": 5.76, "dets": [{"label": "smoke", "score": 0.769693, "box": [0.627725, 0.385891, 0.357862, 0.333744]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.68}], "events": []}
+{"frame": 144, "t": 5.8, "dets": [{"label": "smoke", "score": 0.718381, "box": [0.621858, 0.385891, 0.369595, 0.323314]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.72}], "events": []}
+{"frame": 145, "t": 5.84, "dets": [{"label": "smoke", "score": 0.747702, "box": [0.627725, 0.385891, 0.357862, 0.323314]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.76}], "events": []}
+{"frame": 146, "t": 5.88, "dets": [{"label": "smoke", "score": 0.689059, "box": [0.627725, 0.375462, 0.357862, 0.323314]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.8}], "events": []}
+{"frame": 147, "t": 5.92, "dets": [{"label": "smoke", "score": 0.707385, "box": [0.627725, 0.375462, 0.357862, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.84}], "events": []}
+{"frame": 148, "t": 5.96, "dets": [{"label": "smoke", "score": 0.685394, "box": [0.610125, 0.375462, 0.381328, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.88}], "events": []}
+{"frame": 149, "t": 6.0, "dets": [{"label": "smoke", "score": 0.689059, "box": [0.621858, 0.375462, 0.369595, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.92}], "events": []}
+{"frame": 150, "t": 6.04, "dets": [{"label": "smoke", "score": 0.736707, "box": [0.621858, 0.365032, 0.369595, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 5.96}], "events": []}
+{"frame": 151, "t": 6.08, "dets": [{"label": "smoke", "score": 0.667068, "box": [0.627725, 0.385891, 0.357862, 0.323314]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.0}], "events": []}
+{"frame": 152, "t": 6.12, "dets": [{"label": "smoke", "score": 0.729376, "box": [0.627725, 0.365032, 0.357862, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.04}], "events": []}
+{"frame": 153, "t": 6.16, "dets": [{"label": "smoke", "score": 0.681728, "box": [0.615992, 0.375462, 0.369595, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.08}], "events": []}
+{"frame": 154, "t": 6.2, "dets": [{"label": "smoke", "score": 0.667068, "box": [0.621858, 0.365032, 0.369595, 0.365032]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.12}], "events": []}
+{"frame": 155, "t": 6.24, "dets": [{"label": "smoke", "score": 0.667068, "box": [0.604258, 0.375462, 0.393061, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.16}], "events": []}
+{"frame": 156, "t": 6.28, "dets": [{"label": "smoke", "score": 0.667068, "box": [0.621858, 0.375462, 0.369595, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.2}], "events": []}
+{"frame": 157, "t": 6.32, "dets": [{"label": "smoke", "score": 0.696389, "box": [0.610125, 0.375462, 0.387195, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.24}], "events": []}
+{"frame": 158, "t": 6.36, "dets": [{"label": "smoke", "score": 0.656072, "box": [0.610125, 0.365032, 0.381328, 0.365032]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.28}], "events": []}
+{"frame": 159, "t": 6.4, "dets": [{"label": "smoke", "score": 0.575437, "box": [0.627725, 0.365032, 0.357862, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.32}], "events": []}
+{"frame": 160, "t": 6.44, "dets": [{"label": "smoke", "score": 0.656072, "box": [0.627725, 0.375462, 0.357862, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.36}], "events": []}
+{"frame": 161, "t": 6.48, "dets": [{"label": "smoke", "score": 0.542451, "box": [0.621858, 0.365032, 0.369595, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.4}], "events": []}
+{"frame": 162, "t": 6.52, "dets": [{"label": "smoke", "score": 0.575437, "box": [0.610125, 0.375462, 0.381328, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.44}], "events": []}
+{"frame": 163, "t": 6.56, "dets": [{"label": "smoke", "score": 0.53512, "box": [0.627725, 0.365032, 0.357862, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.48}], "events": []}
+{"frame": 164, "t": 6.6, "dets": [{"label": "smoke", "score": 0.656072, "box": [0.621858, 0.365032, 0.369595, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.52}], "events": []}
+{"frame": 165, "t": 6.64, "dets": [{"label": "smoke", "score": 0.575437, "box": [0.627725, 0.375462, 0.357862, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.56}], "events": []}
+{"frame": 166, "t": 6.68, "dets": [{"label": "smoke", "score": 0.656072, "box": [0.627725, 0.375462, 0.357862, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.6}], "events": []}
+{"frame": 167, "t": 6.72, "dets": [{"label": "smoke", "score": 0.630416, "box": [0.610125, 0.375462, 0.381328, 0.344173]}, {"label": "smoke", "score": 0.373851, "box": [0.27573, 0.709205, 0.0352, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.64}], "events": []}
+{"frame": 168, "t": 6.76, "dets": [{"label": "smoke", "score": 0.641411, "box": [0.610125, 0.375462, 0.381328, 0.344173]}, {"label": "smoke", "score": 0.300547, "box": [0.27573, 0.709205, 0.0352, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.68}], "events": []}
+{"frame": 169, "t": 6.8, "dets": [{"label": "smoke", "score": 0.630416, "box": [0.621858, 0.375462, 0.369595, 0.344173]}, {"label": "smoke", "score": 0.212582, "box": [0.281596, 0.719635, 0.0352, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.72}], "events": []}
+{"frame": 170, "t": 6.84, "dets": [{"label": "smoke", "score": 0.593763, "box": [0.604258, 0.365032, 0.381328, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.76}], "events": []}
+{"frame": 171, "t": 6.88, "dets": [{"label": "smoke", "score": 0.549781, "box": [0.615992, 0.365032, 0.375462, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.8}], "events": []}
+{"frame": 172, "t": 6.92, "dets": [{"label": "smoke", "score": 0.681728, "box": [0.621858, 0.375462, 0.369595, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.84}], "events": []}
+{"frame": 173, "t": 6.96, "dets": [{"label": "smoke", "score": 0.52779, "box": [0.604258, 0.365032, 0.393061, 0.344173]}, {"label": "smoke", "score": 0.26756, "box": [0.27573, 0.719635, 0.041066, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.88}], "events": []}
+{"frame": 174, "t": 7.0, "dets": [{"label": "smoke", "score": 0.601094, "box": [0.621858, 0.375462, 0.369595, 0.344173]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.92}], "events": []}
+{"frame": 175, "t": 7.04, "dets": [{"label": "smoke", "score": 0.582768, "box": [0.621858, 0.365032, 0.369595, 0.344173]}, {"label": "smoke", "score": 0.234573, "box": [0.27573, 0.719635, 0.0352, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 6.96}], "events": []}
+{"frame": 176, "t": 7.08, "dets": [{"label": "smoke", "score": 0.509464, "box": [0.621858, 0.365032, 0.369595, 0.344173]}, {"label": "smoke", "score": 0.278556, "box": [0.27573, 0.719635, 0.041066, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.0}], "events": []}
+{"frame": 177, "t": 7.12, "dets": [{"label": "smoke", "score": 0.52779, "box": [0.627725, 0.365032, 0.357862, 0.344173]}, {"label": "smoke", "score": 0.249234, "box": [0.27573, 0.719635, 0.0352, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.04}], "events": []}
+{"frame": 178, "t": 7.16, "dets": [{"label": "smoke", "score": 0.575437, "box": [0.621858, 0.365032, 0.369595, 0.344173]}, {"label": "smoke", "score": 0.35186, "box": [0.27573, 0.719635, 0.0352, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.08}], "events": []}
+{"frame": 179, "t": 7.2, "dets": [{"label": "smoke", "score": 0.549781, "box": [0.633591, 0.365032, 0.357862, 0.344173]}, {"label": "smoke", "score": 0.384847, "box": [0.27573, 0.719635, 0.0352, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.12}], "events": []}
+{"frame": 180, "t": 7.24, "dets": [{"label": "smoke", "score": 0.406838, "box": [0.621858, 0.354603, 0.369595, 0.365032]}, {"label": "smoke", "score": 0.212582, "box": [0.281596, 0.719635, 0.0352, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.16}], "events": []}
+{"frame": 181, "t": 7.28, "dets": [{"label": "smoke", "score": 0.458151, "box": [0.281596, 0.719635, 0.0352, 0.052147]}, {"label": "smoke", "score": 0.348195, "box": [0.627725, 0.354603, 0.357862, 0.365032]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.2}], "events": []}
+{"frame": 182, "t": 7.32, "dets": [{"label": "smoke", "score": 0.52779, "box": [0.615992, 0.354603, 0.375462, 0.365032]}, {"label": "smoke", "score": 0.476477, "box": [0.269863, 0.709205, 0.041066, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.24}], "events": []}
+{"frame": 183, "t": 7.36, "dets": [{"label": "smoke", "score": 0.348195, "box": [0.615992, 0.354603, 0.375462, 0.365032]}, {"label": "smoke", "score": 0.300547, "box": [0.281596, 0.719635, 0.0352, 0.052147]}, {"label": "smoke", "score": 0.278556, "box": [0.281596, 0.719635, 0.029333, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.28}], "events": []}
+{"frame": 184, "t": 7.4, "dets": [{"label": "smoke", "score": 0.52779, "box": [0.615992, 0.354603, 0.375462, 0.365032]}, {"label": "smoke", "score": 0.234573, "box": [0.27573, 0.719635, 0.0352, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.32}], "events": []}
+{"frame": 185, "t": 7.44, "dets": [{"label": "smoke", "score": 0.491138, "box": [0.621858, 0.354603, 0.369595, 0.365032]}, {"label": "smoke", "score": 0.315208, "box": [0.281596, 0.719635, 0.0352, 0.041718]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.36}], "events": []}
+{"frame": 186, "t": 7.48, "dets": [{"label": "smoke", "score": 0.469146, "box": [0.281596, 0.719635, 0.0352, 0.052147]}, {"label": "smoke", "score": 0.414168, "box": [0.621858, 0.354603, 0.369595, 0.365032]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.4}], "events": []}
+{"frame": 187, "t": 7.52, "dets": [{"label": "smoke", "score": 0.568107, "box": [0.621858, 0.354603, 0.369595, 0.365032]}, {"label": "smoke", "score": 0.340864, "box": [0.269863, 0.709205, 0.041066, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.44}], "events": []}
+{"frame": 188, "t": 7.56, "dets": [{"label": "smoke", "score": 0.454486, "box": [0.269863, 0.709205, 0.046933, 0.052147]}, {"label": "smoke", "score": 0.252899, "box": [0.615992, 0.354603, 0.375462, 0.365032]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.48}], "events": []}
+{"frame": 189, "t": 7.6, "dets": [{"label": "smoke", "score": 0.373851, "box": [0.269863, 0.709205, 0.041066, 0.052147]}, {"label": "smoke", "score": 0.227243, "box": [0.615992, 0.354603, 0.381328, 0.365032]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.52}], "events": []}
+{"frame": 190, "t": 7.64, "dets": [{"label": "smoke", "score": 0.421499, "box": [0.269863, 0.709205, 0.041066, 0.052147]}, {"label": "smoke", "score": 0.293217, "box": [0.621858, 0.354603, 0.369595, 0.365032]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.56}], "events": []}
+{"frame": 191, "t": 7.68, "dets": [{"label": "smoke", "score": 0.491138, "box": [0.269863, 0.709205, 0.041066, 0.052147]}, {"label": "smoke", "score": 0.208917, "box": [0.610125, 0.354603, 0.387195, 0.365032]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.6}], "events": []}
+{"frame": 192, "t": 7.72, "dets": [{"label": "smoke", "score": 0.516794, "box": [0.269863, 0.709205, 0.041066, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.64}], "events": []}
+{"frame": 193, "t": 7.76, "dets": [{"label": "smoke", "score": 0.476477, "box": [0.269863, 0.709205, 0.041066, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.68}], "events": []}
+{"frame": 194, "t": 7.8, "dets": [{"label": "smoke", "score": 0.454486, "box": [0.269863, 0.709205, 0.046933, 0.052147]}, {"label": "smoke", "score": 0.384847, "box": [0.281596, 0.719635, 0.029333, 0.052147]}, {"label": "smoke", "score": 0.205252, "box": [0.615992, 0.344173, 0.375462, 0.375462]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.72}], "events": []}
+{"frame": 195, "t": 7.84, "dets": [{"label": "smoke", "score": 0.502133, "box": [0.269863, 0.709205, 0.041066, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.76}], "events": []}
+{"frame": 196, "t": 7.88, "dets": [{"label": "smoke", "score": 0.421499, "box": [0.269863, 0.719635, 0.041066, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.8}], "events": []}
+{"frame": 197, "t": 7.92, "dets": [{"label": "smoke", "score": 0.458151, "box": [0.269863, 0.719635, 0.041066, 0.052147]}, {"label": "smoke", "score": 0.216247, "box": [0.610125, 0.354603, 0.381328, 0.365032]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.84}], "events": []}
+{"frame": 198, "t": 7.96, "dets": [{"label": "smoke", "score": 0.491138, "box": [0.269863, 0.719635, 0.041066, 0.052147]}, {"label": "smoke", "score": 0.216247, "box": [0.604258, 0.344173, 0.393061, 0.375462]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.88}], "events": []}
+{"frame": 199, "t": 8.0, "dets": [{"label": "smoke", "score": 0.447155, "box": [0.27573, 0.719635, 0.041066, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.92}], "events": []}
+{"frame": 200, "t": 8.04, "dets": [{"label": "smoke", "score": 0.234573, "box": [0.27573, 0.719635, 0.0352, 0.052147]}, {"label": "smoke", "score": 0.216247, "box": [0.598392, 0.344173, 0.398928, 0.375462]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 7.96}], "events": []}
+{"frame": 201, "t": 8.08, "dets": [{"label": "smoke", "score": 0.216247, "box": [0.604258, 0.354603, 0.393061, 0.365032]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.0}], "events": []}
+{"frame": 202, "t": 8.12, "dets": [{"label": "smoke", "score": 0.447155, "box": [0.27573, 0.719635, 0.0352, 0.052147]}, {"label": "smoke", "score": 0.208917, "box": [0.574926, 0.344173, 0.410661, 0.385891]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.04}], "events": []}
+{"frame": 203, "t": 8.16, "dets": [{"label": "smoke", "score": 0.340864, "box": [0.27573, 0.719635, 0.0352, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.08}], "events": []}
+{"frame": 204, "t": 8.2, "dets": [{"label": "smoke", "score": 0.245569, "box": [0.598392, 0.354603, 0.398928, 0.365032]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.12}], "events": []}
+{"frame": 205, "t": 8.24, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.16}], "events": []}
+{"frame": 206, "t": 8.28, "dets": [{"label": "smoke", "score": 0.256564, "box": [0.281596, 0.719635, 0.029333, 0.052147]}, {"label": "smoke", "score": 0.249234, "box": [0.610125, 0.354603, 0.381328, 0.365032]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.2}], "events": []}
+{"frame": 207, "t": 8.32, "dets": [{"label": "smoke", "score": 0.285886, "box": [0.621858, 0.354603, 0.369595, 0.365032]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.24}], "events": []}
+{"frame": 208, "t": 8.36, "dets": [{"label": "smoke", "score": 0.326203, "box": [0.615992, 0.344173, 0.369595, 0.375462]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.28}], "events": []}
+{"frame": 209, "t": 8.4, "dets": [{"label": "smoke", "score": 0.216247, "box": [0.27573, 0.719635, 0.0352, 0.052147]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.32}], "events": []}
+{"frame": 210, "t": 8.44, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.36}], "events": []}
+{"frame": 211, "t": 8.48, "dets": [{"label": "smoke", "score": 0.278556, "box": [0.604258, 0.344173, 0.393061, 0.385891]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.4}], "events": []}
+{"frame": 212, "t": 8.52, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.44}], "events": []}
+{"frame": 213, "t": 8.56, "dets": [{"label": "smoke", "score": 0.256564, "box": [0.627725, 0.344173, 0.357862, 0.385891]}, {"label": "smoke", "score": 0.205252, "box": [0.281596, 0.719635, 0.029333, 0.062577]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.48}], "events": []}
+{"frame": 214, "t": 8.6, "dets": [{"label": "smoke", "score": 0.238238, "box": [0.610125, 0.344173, 0.381328, 0.385891]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.52}], "events": []}
+{"frame": 215, "t": 8.64, "dets": [{"label": "smoke", "score": 0.219912, "box": [0.621858, 0.354603, 0.369595, 0.365032]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.56}], "events": []}
+{"frame": 216, "t": 8.68, "dets": [{"label": "smoke", "score": 0.219912, "box": [0.615992, 0.344173, 0.375462, 0.375462]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.6}], "events": []}
+{"frame": 217, "t": 8.72, "dets": [{"label": "smoke", "score": 0.216247, "box": [0.621858, 0.344173, 0.369595, 0.375462]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.64}], "events": []}
+{"frame": 218, "t": 8.76, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.68}], "events": []}
+{"frame": 219, "t": 8.8, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.72}], "events": []}
+{"frame": 220, "t": 8.84, "dets": [{"label": "smoke", "score": 0.219912, "box": [0.27573, 0.719635, 0.0352, 0.062577]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.76}], "events": []}
+{"frame": 221, "t": 8.88, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.8}], "events": []}
+{"frame": 222, "t": 8.92, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.84}], "events": []}
+{"frame": 223, "t": 8.96, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.88}], "events": []}
+{"frame": 224, "t": 9.0, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.92}], "events": []}
+{"frame": 225, "t": 9.04, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 8.96}], "events": []}
+{"frame": 226, "t": 9.08, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.0}], "events": []}
+{"frame": 227, "t": 9.12, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.04}], "events": []}
+{"frame": 228, "t": 9.16, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.08}], "events": []}
+{"frame": 229, "t": 9.2, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.12}], "events": []}
+{"frame": 230, "t": 9.24, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.16}], "events": []}
+{"frame": 231, "t": 9.28, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.2}], "events": []}
+{"frame": 232, "t": 9.32, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.24}], "events": []}
+{"frame": 233, "t": 9.36, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.28}], "events": []}
+{"frame": 234, "t": 9.4, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.32}], "events": []}
+{"frame": 235, "t": 9.44, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.36}], "events": []}
+{"frame": 236, "t": 9.48, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.4}], "events": []}
+{"frame": 237, "t": 9.52, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.44}], "events": []}
+{"frame": 238, "t": 9.56, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.48}], "events": []}
+{"frame": 239, "t": 9.6, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.52}], "events": []}
+{"frame": 240, "t": 9.64, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.56}], "events": []}
+{"frame": 241, "t": 9.68, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.6}], "events": []}
+{"frame": 242, "t": 9.72, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.64}], "events": []}
+{"frame": 243, "t": 9.76, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.68}], "events": []}
+{"frame": 244, "t": 9.8, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.72}], "events": []}
+{"frame": 245, "t": 9.84, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.76}], "events": []}
+{"frame": 246, "t": 9.88, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.8}], "events": []}
+{"frame": 247, "t": 9.92, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.84}], "events": []}
+{"frame": 248, "t": 9.96, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.88}], "events": []}
+{"frame": 249, "t": 10.0, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.92}], "events": []}
+{"frame": 250, "t": 10.04, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 9.96}], "events": []}
+{"frame": 251, "t": 10.08, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.0}], "events": []}
+{"frame": 252, "t": 10.12, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.04}], "events": []}
+{"frame": 253, "t": 10.16, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.08}], "events": []}
+{"frame": 254, "t": 10.2, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.12}], "events": []}
+{"frame": 255, "t": 10.24, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.16}], "events": []}
+{"frame": 256, "t": 10.28, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.2}], "events": []}
+{"frame": 257, "t": 10.32, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.24}], "events": []}
+{"frame": 258, "t": 10.36, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.28}], "events": []}
+{"frame": 259, "t": 10.4, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.32}], "events": []}
+{"frame": 260, "t": 10.44, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.36}], "events": []}
+{"frame": 261, "t": 10.48, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.4}], "events": []}
+{"frame": 262, "t": 10.52, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.44}], "events": []}
+{"frame": 263, "t": 10.56, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.48}], "events": []}
+{"frame": 264, "t": 10.6, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.52}], "events": []}
+{"frame": 265, "t": 10.64, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.56}], "events": []}
+{"frame": 266, "t": 10.68, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.6}], "events": []}
+{"frame": 267, "t": 10.72, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.64}], "events": []}
+{"frame": 268, "t": 10.76, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.68}], "events": []}
+{"frame": 269, "t": 10.8, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.72}], "events": []}
+{"frame": 270, "t": 10.84, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.76}], "events": []}
+{"frame": 271, "t": 10.88, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.8}], "events": []}
+{"frame": 272, "t": 10.92, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.84}], "events": []}
+{"frame": 273, "t": 10.96, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.88}], "events": []}
+{"frame": 274, "t": 11.0, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.92}], "events": []}
+{"frame": 275, "t": 11.04, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 10.96}], "events": []}
+{"frame": 276, "t": 11.08, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.0}], "events": []}
+{"frame": 277, "t": 11.12, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.04}], "events": []}
+{"frame": 278, "t": 11.16, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.08}], "events": []}
+{"frame": 279, "t": 11.2, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.12}], "events": []}
+{"frame": 280, "t": 11.24, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.16}], "events": []}
+{"frame": 281, "t": 11.28, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.2}], "events": []}
+{"frame": 282, "t": 11.32, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.24}], "events": []}
+{"frame": 283, "t": 11.36, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.28}], "events": []}
+{"frame": 284, "t": 11.4, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.32}], "events": []}
+{"frame": 285, "t": 11.44, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.36}], "events": []}
+{"frame": 286, "t": 11.48, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.4}], "events": []}
+{"frame": 287, "t": 11.52, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.44}], "events": []}
+{"frame": 288, "t": 11.56, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.48}], "events": []}
+{"frame": 289, "t": 11.6, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.52}], "events": []}
+{"frame": 290, "t": 11.64, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.56}], "events": []}
+{"frame": 291, "t": 11.68, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.6}], "events": []}
+{"frame": 292, "t": 11.72, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.64}], "events": []}
+{"frame": 293, "t": 11.76, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.68}], "events": []}
+{"frame": 294, "t": 11.8, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.72}], "events": []}
+{"frame": 295, "t": 11.84, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.76}], "events": []}
+{"frame": 296, "t": 11.88, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.8}], "events": []}
+{"frame": 297, "t": 11.92, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.84}], "events": []}
+{"frame": 298, "t": 11.96, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.88}], "events": []}
+{"frame": 299, "t": 12.0, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.92}], "events": []}
+{"frame": 300, "t": 12.04, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 11.96}], "events": []}
+{"frame": 301, "t": 12.08, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.0}], "events": []}
+{"frame": 302, "t": 12.12, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.04}], "events": []}
+{"frame": 303, "t": 12.16, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.08}], "events": []}
+{"frame": 304, "t": 12.2, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.12}], "events": []}
+{"frame": 305, "t": 12.24, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.16}], "events": []}
+{"frame": 306, "t": 12.28, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.2}], "events": []}
+{"frame": 307, "t": 12.32, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.24}], "events": []}
+{"frame": 308, "t": 12.36, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.28}], "events": []}
+{"frame": 309, "t": 12.4, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.32}], "events": []}
+{"frame": 310, "t": 12.44, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.36}], "events": []}
+{"frame": 311, "t": 12.48, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.4}], "events": []}
+{"frame": 312, "t": 12.52, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.44}], "events": []}
+{"frame": 313, "t": 12.56, "dets": [{"label": "smoke", "score": 0.212582, "box": [0.25813, 0.730064, 0.046933, 0.041718]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.48}], "events": []}
+{"frame": 314, "t": 12.6, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.52}], "events": []}
+{"frame": 315, "t": 12.64, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.56}], "events": []}
+{"frame": 316, "t": 12.68, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.6}], "events": []}
+{"frame": 317, "t": 12.72, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.64}], "events": []}
+{"frame": 318, "t": 12.76, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.68}], "events": []}
+{"frame": 319, "t": 12.8, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.72}], "events": []}
+{"frame": 320, "t": 12.84, "dets": [{"label": "smoke", "score": 0.212582, "box": [0.263996, 0.719635, 0.046933, 0.062577]}], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.76}], "events": []}
+{"frame": 321, "t": 12.88, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.8}], "events": []}
+{"frame": 322, "t": 12.92, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.84}], "events": []}
+{"frame": 323, "t": 12.96, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.88}], "events": []}
+{"frame": 324, "t": 13.0, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.92}], "events": []}
+{"frame": 325, "t": 13.04, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 12.96}], "events": []}
+{"frame": 326, "t": 13.08, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 13.0}], "events": []}
+{"frame": 327, "t": 13.12, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "smoke", "progress": 1.0, "secs": 13.04}], "events": []}
+{"frame": 328, "t": 13.16, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.08}], "events": []}
+{"frame": 329, "t": 13.2, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.12}], "events": []}
+{"frame": 330, "t": 13.24, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.16}], "events": []}
+{"frame": 331, "t": 13.28, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.2}], "events": []}
+{"frame": 332, "t": 13.32, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.24}], "events": []}
+{"frame": 333, "t": 13.36, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.28}], "events": []}
+{"frame": 334, "t": 13.4, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.32}], "events": []}
+{"frame": 335, "t": 13.44, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.36}], "events": []}
+{"frame": 336, "t": 13.48, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.4}], "events": []}
+{"frame": 337, "t": 13.52, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.44}], "events": []}
+{"frame": 338, "t": 13.56, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.48}], "events": []}
+{"frame": 339, "t": 13.6, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.52}], "events": []}
+{"frame": 340, "t": 13.64, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.56}], "events": []}
+{"frame": 341, "t": 13.68, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.6}], "events": []}
+{"frame": 342, "t": 13.72, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.64}], "events": []}
+{"frame": 343, "t": 13.76, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.68}], "events": []}
+{"frame": 344, "t": 13.8, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.72}], "events": []}
+{"frame": 345, "t": 13.84, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.76}], "events": []}
+{"frame": 346, "t": 13.88, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.8}], "events": []}
+{"frame": 347, "t": 13.92, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.84}], "events": []}
+{"frame": 348, "t": 13.96, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.88}], "events": []}
+{"frame": 349, "t": 14.0, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.92}], "events": []}
+{"frame": 350, "t": 14.04, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 13.96}], "events": []}
+{"frame": 351, "t": 14.08, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.0}], "events": []}
+{"frame": 352, "t": 14.12, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.04}], "events": []}
+{"frame": 353, "t": 14.16, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.08}], "events": []}
+{"frame": 354, "t": 14.2, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.12}], "events": []}
+{"frame": 355, "t": 14.24, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.16}], "events": []}
+{"frame": 356, "t": 14.28, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.2}], "events": []}
+{"frame": 357, "t": 14.32, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.24}], "events": []}
+{"frame": 358, "t": 14.36, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.28}], "events": []}
+{"frame": 359, "t": 14.4, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.32}], "events": []}
+{"frame": 360, "t": 14.44, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.36}], "events": []}
+{"frame": 361, "t": 14.48, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.4}], "events": []}
+{"frame": 362, "t": 14.52, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.44}], "events": []}
+{"frame": 363, "t": 14.56, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.48}], "events": []}
+{"frame": 364, "t": 14.6, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.52}], "events": []}
+{"frame": 365, "t": 14.64, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.56}], "events": []}
+{"frame": 366, "t": 14.68, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.6}], "events": []}
+{"frame": 367, "t": 14.72, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.64}], "events": []}
+{"frame": 368, "t": 14.76, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.68}], "events": []}
+{"frame": 369, "t": 14.8, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.72}], "events": []}
+{"frame": 370, "t": 14.84, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.76}], "events": []}
+{"frame": 371, "t": 14.88, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.8}], "events": []}
+{"frame": 372, "t": 14.92, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.84}], "events": []}
+{"frame": 373, "t": 14.96, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.88}], "events": []}
+{"frame": 374, "t": 15.0, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.92}], "events": []}
+{"frame": 375, "t": 15.04, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 14.96}], "events": []}
+{"frame": 376, "t": 15.08, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.0}], "events": []}
+{"frame": 377, "t": 15.12, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.04}], "events": []}
+{"frame": 378, "t": 15.16, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.08}], "events": []}
+{"frame": 379, "t": 15.2, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.12}], "events": []}
+{"frame": 380, "t": 15.24, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.16}], "events": []}
+{"frame": 381, "t": 15.28, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.2}], "events": []}
+{"frame": 382, "t": 15.32, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.24}], "events": []}
+{"frame": 383, "t": 15.36, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.28}], "events": []}
+{"frame": 384, "t": 15.4, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.32}], "events": []}
+{"frame": 385, "t": 15.44, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.36}], "events": []}
+{"frame": 386, "t": 15.48, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.4}], "events": []}
+{"frame": 387, "t": 15.52, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.44}], "events": []}
+{"frame": 388, "t": 15.56, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.48}], "events": []}
+{"frame": 389, "t": 15.6, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.52}], "events": []}
+{"frame": 390, "t": 15.64, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.56}], "events": []}
+{"frame": 391, "t": 15.68, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.6}], "events": []}
+{"frame": 392, "t": 15.72, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.64}], "events": []}
+{"frame": 393, "t": 15.76, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.68}], "events": []}
+{"frame": 394, "t": 15.8, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.72}], "events": []}
+{"frame": 395, "t": 15.84, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.76}], "events": []}
+{"frame": 396, "t": 15.88, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.8}], "events": []}
+{"frame": 397, "t": 15.92, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.84}], "events": []}
+{"frame": 398, "t": 15.96, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.88}], "events": []}
+{"frame": 399, "t": 16.0, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.92}], "events": []}
+{"frame": 400, "t": 16.04, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 15.96}], "events": []}
+{"frame": 401, "t": 16.08, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.0}], "events": []}
+{"frame": 402, "t": 16.12, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.04}], "events": []}
+{"frame": 403, "t": 16.16, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.08}], "events": []}
+{"frame": 404, "t": 16.2, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.12}], "events": []}
+{"frame": 405, "t": 16.24, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.16}], "events": []}
+{"frame": 406, "t": 16.28, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.2}], "events": []}
+{"frame": 407, "t": 16.32, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.24}], "events": []}
+{"frame": 408, "t": 16.36, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.28}], "events": []}
+{"frame": 409, "t": 16.4, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.32}], "events": []}
+{"frame": 410, "t": 16.44, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.36}], "events": []}
+{"frame": 411, "t": 16.48, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.4}], "events": []}
+{"frame": 412, "t": 16.52, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.44}], "events": []}
+{"frame": 413, "t": 16.56, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.48}], "events": []}
+{"frame": 414, "t": 16.6, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.52}], "events": []}
+{"frame": 415, "t": 16.64, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.56}], "events": []}
+{"frame": 416, "t": 16.68, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.6}], "events": []}
+{"frame": 417, "t": 16.72, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.64}], "events": []}
+{"frame": 418, "t": 16.76, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.68}], "events": []}
+{"frame": 419, "t": 16.8, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.72}], "events": []}
+{"frame": 420, "t": 16.84, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.76}], "events": []}
+{"frame": 421, "t": 16.88, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.8}], "events": []}
+{"frame": 422, "t": 16.92, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.84}], "events": []}
+{"frame": 423, "t": 16.96, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.88}], "events": []}
+{"frame": 424, "t": 17.0, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.92}], "events": []}
+{"frame": 425, "t": 17.04, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 16.96}], "events": []}
+{"frame": 426, "t": 17.08, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.0}], "events": []}
+{"frame": 427, "t": 17.12, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.04}], "events": []}
+{"frame": 428, "t": 17.16, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.08}], "events": []}
+{"frame": 429, "t": 17.2, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.12}], "events": []}
+{"frame": 430, "t": 17.24, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.16}], "events": []}
+{"frame": 431, "t": 17.28, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.2}], "events": []}
+{"frame": 432, "t": 17.32, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.24}], "events": []}
+{"frame": 433, "t": 17.36, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.28}], "events": []}
+{"frame": 434, "t": 17.4, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.32}], "events": []}
+{"frame": 435, "t": 17.44, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.36}], "events": []}
+{"frame": 436, "t": 17.48, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.4}], "events": []}
+{"frame": 437, "t": 17.52, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.44}], "events": []}
+{"frame": 438, "t": 17.56, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.48}], "events": []}
+{"frame": 439, "t": 17.6, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.52}], "events": []}
+{"frame": 440, "t": 17.64, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.56}], "events": []}
+{"frame": 441, "t": 17.68, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.6}], "events": []}
+{"frame": 442, "t": 17.72, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.64}], "events": []}
+{"frame": 443, "t": 17.76, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.68}], "events": []}
+{"frame": 444, "t": 17.8, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.72}], "events": []}
+{"frame": 445, "t": 17.84, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.76}], "events": []}
+{"frame": 446, "t": 17.88, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.8}], "events": []}
+{"frame": 447, "t": 17.92, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.84}], "events": []}
+{"frame": 448, "t": 17.96, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.88}], "events": []}
+{"frame": 449, "t": 18.0, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.92}], "events": []}
+{"frame": 450, "t": 18.04, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 17.96}], "events": []}
+{"frame": 451, "t": 18.08, "dets": [], "zones": [{"name": "Whole view", "state": "alert", "cause": "fire", "progress": 1.0, "secs": 18.0}], "events": []}
+{"frame": 452, "t": 18.12, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": ["clear"]}
+{"frame": 453, "t": 18.16, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 454, "t": 18.2, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 455, "t": 18.24, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 456, "t": 18.28, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 457, "t": 18.32, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 458, "t": 18.36, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 459, "t": 18.4, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 460, "t": 18.44, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 461, "t": 18.48, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 462, "t": 18.52, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 463, "t": 18.56, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 464, "t": 18.6, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 465, "t": 18.64, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 466, "t": 18.68, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 467, "t": 18.72, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 468, "t": 18.76, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 469, "t": 18.8, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 470, "t": 18.84, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 471, "t": 18.88, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 472, "t": 18.92, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 473, "t": 18.96, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 474, "t": 19.0, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 475, "t": 19.04, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 476, "t": 19.08, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 477, "t": 19.12, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 478, "t": 19.16, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 479, "t": 19.2, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 480, "t": 19.24, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 481, "t": 19.28, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 482, "t": 19.32, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 483, "t": 19.36, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 484, "t": 19.4, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 485, "t": 19.44, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 486, "t": 19.48, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 487, "t": 19.52, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 488, "t": 19.56, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 489, "t": 19.6, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 490, "t": 19.64, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 491, "t": 19.68, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 492, "t": 19.72, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 493, "t": 19.76, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 494, "t": 19.8, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 495, "t": 19.84, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 496, "t": 19.88, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 497, "t": 19.92, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 498, "t": 19.96, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 499, "t": 20.0, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 500, "t": 20.04, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 501, "t": 20.08, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 502, "t": 20.12, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 503, "t": 20.16, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 504, "t": 20.2, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 505, "t": 20.24, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 506, "t": 20.28, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 507, "t": 20.32, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 508, "t": 20.36, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 509, "t": 20.4, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 510, "t": 20.44, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 511, "t": 20.48, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 512, "t": 20.52, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 513, "t": 20.56, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 514, "t": 20.6, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 515, "t": 20.64, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 516, "t": 20.68, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 517, "t": 20.72, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 518, "t": 20.76, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 519, "t": 20.8, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 520, "t": 20.84, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 521, "t": 20.88, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 522, "t": 20.92, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 523, "t": 20.96, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 524, "t": 21.0, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 525, "t": 21.04, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 526, "t": 21.08, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 527, "t": 21.12, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 528, "t": 21.16, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 529, "t": 21.2, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 530, "t": 21.24, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 531, "t": 21.28, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 532, "t": 21.32, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 533, "t": 21.36, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 534, "t": 21.4, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 535, "t": 21.44, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 536, "t": 21.48, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 537, "t": 21.52, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 538, "t": 21.56, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 539, "t": 21.6, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 540, "t": 21.64, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 541, "t": 21.68, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 542, "t": 21.72, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 543, "t": 21.76, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 544, "t": 21.8, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 545, "t": 21.84, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 546, "t": 21.88, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 547, "t": 21.92, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 548, "t": 21.96, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 549, "t": 22.0, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 550, "t": 22.04, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 551, "t": 22.08, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 552, "t": 22.12, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 553, "t": 22.16, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 554, "t": 22.2, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 555, "t": 22.24, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 556, "t": 22.28, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 557, "t": 22.32, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 558, "t": 22.36, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 559, "t": 22.4, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 560, "t": 22.44, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 561, "t": 22.48, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 562, "t": 22.52, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 563, "t": 22.56, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 564, "t": 22.6, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 565, "t": 22.64, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 566, "t": 22.68, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 567, "t": 22.72, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 568, "t": 22.76, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 569, "t": 22.8, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 570, "t": 22.84, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 571, "t": 22.88, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 572, "t": 22.92, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 573, "t": 22.96, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 574, "t": 23.0, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 575, "t": 23.04, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 576, "t": 23.08, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 577, "t": 23.12, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 578, "t": 23.16, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 579, "t": 23.2, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 580, "t": 23.24, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 581, "t": 23.28, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 582, "t": 23.32, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 583, "t": 23.36, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 584, "t": 23.4, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 585, "t": 23.44, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 586, "t": 23.48, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 587, "t": 23.52, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 588, "t": 23.56, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 589, "t": 23.6, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 590, "t": 23.64, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 591, "t": 23.68, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 592, "t": 23.72, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 593, "t": 23.76, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 594, "t": 23.8, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 595, "t": 23.84, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 596, "t": 23.88, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 597, "t": 23.92, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 598, "t": 23.96, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 599, "t": 24.0, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 600, "t": 24.04, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 601, "t": 24.08, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 602, "t": 24.12, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 603, "t": 24.16, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 604, "t": 24.2, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 605, "t": 24.24, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 606, "t": 24.28, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 607, "t": 24.32, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 608, "t": 24.36, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 609, "t": 24.4, "dets": [{"label": "smoke", "score": 0.208917, "box": [0.25813, 0.698776, 0.052799, 0.052147]}], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 610, "t": 24.44, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 611, "t": 24.48, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 612, "t": 24.52, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 613, "t": 24.56, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 614, "t": 24.6, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 615, "t": 24.64, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 616, "t": 24.68, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 617, "t": 24.72, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 618, "t": 24.76, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 619, "t": 24.8, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 620, "t": 24.84, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 621, "t": 24.88, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 622, "t": 24.92, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 623, "t": 24.96, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 624, "t": 25.0, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 625, "t": 25.04, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 626, "t": 25.08, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 627, "t": 25.12, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 628, "t": 25.16, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 629, "t": 25.2, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 630, "t": 25.24, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 631, "t": 25.28, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 632, "t": 25.32, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 633, "t": 25.36, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 634, "t": 25.4, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 635, "t": 25.44, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 636, "t": 25.48, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 637, "t": 25.52, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 638, "t": 25.56, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 639, "t": 25.6, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 640, "t": 25.64, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 641, "t": 25.68, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 642, "t": 25.72, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 643, "t": 25.76, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 644, "t": 25.8, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 645, "t": 25.84, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 646, "t": 25.88, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 647, "t": 25.92, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 648, "t": 25.96, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 649, "t": 26.0, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 650, "t": 26.04, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 651, "t": 26.08, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 652, "t": 26.12, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 653, "t": 26.16, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 654, "t": 26.2, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 655, "t": 26.24, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 656, "t": 26.28, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 657, "t": 26.32, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 658, "t": 26.36, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 659, "t": 26.4, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 660, "t": 26.44, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 661, "t": 26.48, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 662, "t": 26.52, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 663, "t": 26.56, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 664, "t": 26.6, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 665, "t": 26.64, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 666, "t": 26.68, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 667, "t": 26.72, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 668, "t": 26.76, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 669, "t": 26.8, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 670, "t": 26.84, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 671, "t": 26.88, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 672, "t": 26.92, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 673, "t": 26.96, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 674, "t": 27.0, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 675, "t": 27.04, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 676, "t": 27.08, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 677, "t": 27.12, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 678, "t": 27.16, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 679, "t": 27.2, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 680, "t": 27.24, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 681, "t": 27.28, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 682, "t": 27.32, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 683, "t": 27.36, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 684, "t": 27.4, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 685, "t": 27.44, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 686, "t": 27.48, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 687, "t": 27.52, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 688, "t": 27.56, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 689, "t": 27.6, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 690, "t": 27.64, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 691, "t": 27.68, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 692, "t": 27.72, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 693, "t": 27.76, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 694, "t": 27.8, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 695, "t": 27.84, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 696, "t": 27.88, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 697, "t": 27.92, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 698, "t": 27.96, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 699, "t": 28.0, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}
+{"frame": 700, "t": 28.04, "dets": [], "zones": [{"name": "Whole view", "state": "clear", "cause": null, "progress": 0.0, "secs": 0.0}], "events": []}

@@ -1,0 +1,7 @@
+# Not published, so no corner mark (check-brand skips these):
+# the diagram's source photos and ground; the diagram itself carries the mark
+images/diagram/assets/*
+# safe-zone check sheets, superseded renders and thumbnail source photos
+media/safe-zone/*
+media/superseded/*
+media/thumbs/photo-*.png

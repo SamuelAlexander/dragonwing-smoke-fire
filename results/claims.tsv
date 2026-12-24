@@ -1,0 +1,88 @@
+id	claim	kind	source	match	how
+images_rounded	21,000 open images	derived	-	-	21,527 images (row images), rounded down
+yolox_ver	0.3	external	https://github.com/Megvii-BaseDetection/YOLOX	-	YOLOX's release line; vendored at commit 6ddff48
+time_reader	3 hours	estimate	-	-	reader's hands-on time, not timed
+gpu_time	2 hours	measured	results/train/cloud/pod.json	"hours": 1.935	launch_pod.sh up to down; rounded
+conf_floor	20%	config	scripts/smoke_app.py	default=20.0	qtimlpostprocess confidence floor, percent
+fire_s	3 seconds	config	scripts/fire_rules.py	fire_s: float = 3.0	rule default
+nvc_images	20 test images	measured	results/npu_vs_cpu/summary.json	"images": 20	npu_vs_cpu.py compare
+min_frac	70%	config	scripts/fire_rules.py	min_fraction: float = 0.7	rule default, 0.7 = 70%
+smoke_s	5 seconds	config	scripts/fire_rules.py	smoke_s: float = 5.0	rule default
+images	21,527 images	measured	results/train/cloud/pod_train.log	'images': 21527	dfire_to_coco.py on the pod
+dfire_gb	3 GB	derived	-	-	3.1 GB zip (row zip_gb), rounded
+image_gb	4 GB	measured	results/board_env.log	3.99GB	docker images on the board
+zip_gb	3.1 GB	derived	results/train/dfire_download.log	-	3135725922 bytes (ls -l) / 1e9 = 3.1 GB
+test_images	4,306 test images	measured	results/train/cloud/pod_train.log	'images': 4306	dfire_to_coco.py on the pod
+mac_step	1.86 s	measured	results/train/mac_timing_nano416.log	mean step 1.862s	train.py --max-iters 100 on the M1 Pro
+mac_batch	16 images	measured	results/train/mac_timing_nano416.log	batch 16	train.py default batch
+mac_epoch	36 minutes	measured	results/train/mac_timing_nano416.log	projected epoch 35.8 min	train.py --max-iters 100
+rate	0.89	measured	results/train/cloud/pod.json	"usd_per_hr": 0.89	RunPod secure RTX 4090 rate
+epoch_min	1.3 minutes	measured	results/train/cloud/train.log	done in 1.3 min	fastest epochs
+epoch_max	2.1 minutes	measured	results/train/cloud/train.log	done in 2.1 min	slowest epochs
+pod_hours	1.9 hours	measured	results/train/cloud/pod.json	"hours": 1.935	launch_pod.sh up to down
+map50	0.787	measured	results/train/cloud/eval_test.json	"mAP50": 0.7867	evaluate.py --split test
+map5095	0.451	measured	results/train/cloud/eval_test.json	"mAP50_95": 0.451	evaluate.py --split test
+ap_smoke	0.843	measured	results/train/cloud/eval_test.json	"AP50_smoke": 0.8433	evaluate.py --split test
+ap_fire	0.730	measured	results/train/cloud/eval_test.json	"AP50_fire": 0.7302	evaluate.py --split test
+val_plateau	0.75	measured	results/train/cloud/train.log	"mAP50": 0.7524	val mAP@0.5 at epochs 20 to 55: 0.736 to 0.757
+val_last	0.80	measured	results/train/cloud/train.log	"mAP50": 0.802	val mAP@0.5 at epoch 60
+smoke_box	14%	measured	results/train/box_sizes.log	median box 14.27%	box_sizes.py --split test
+fire_box	0.5%	measured	results/train/box_sizes.log	median box 0.53%	box_sizes.py --split test
+fire_small	32%	measured	results/train/box_sizes.log	927 (32%)	box_sizes.py --split test
+small_px	32 pixels	config	scripts/box_sizes.py	32 * 32	COCO's small-object size
+smoke_small	4%	measured	results/train/box_sizes.log	94 (4%)	box_sizes.py --split test
+export_diff	0.0017 pixels	measured	results/export_check.log	max box diff 0.0017 px	export_aihub.py --check, worst of four images
+nvc_matched	34 of 34	measured	results/npu_vs_cpu/summary.json	"matched": 34	npu_vs_cpu.py compare; "cpu": 34
+nvc_iou	0.944	measured	results/npu_vs_cpu/summary.json	"mean_iou": 0.9437	npu_vs_cpu.py compare
+nvc_min	0.556	measured	results/npu_vs_cpu/summary.json	"min_iou": 0.5556	npu_vs_cpu.py compare
+nvc_score	0.095	measured	results/npu_vs_cpu/summary.json	"max_score_diff": 0.0953	npu_vs_cpu.py compare
+nvc_extra	0.359	measured	results/npu_vs_cpu/per_image.json	0.3591902	WEB10573.jpg, the extra NPU fire box
+quant_step	1%	derived	results/npu_vs_cpu/per_image.json	-	AoF07938.jpg box y 0.3442 (CPU) vs 0.3546 (NPU): 0.0104 of the image height; largest edge shift per matched box, in steps: 0 on 13, 1 on 16, 2 on 4, 4 on 1
+weld_secs	0.5 s	measured	results/eval/runs/32243438/frames.jsonl	"secs": 0.46	logged frame 29, the welding still
+weld_score	0.74	measured	results/eval/runs/32243438/frames.jsonl	0.744	logged frame 29, the welding still
+flick_8	8 s	measured	results/flicker/events.jsonl	"t": 8.067	suspect event
+flick_19	19 s	measured	results/flicker/events.jsonl	"t": 19.033	dismissed event
+flick_21	21 s	measured	results/flicker/events.jsonl	"t": 21.1	second suspect event
+flick_24	24 s	measured	results/flicker/events.jsonl	"t": 24.1	alert event (the timeline's red band starts)
+flick_41	41 s	measured	results/flicker/events.jsonl	"t": 41.067	clear event (the red band ends)
+clips	29 Pexels clips	derived	results/eval/summary.json	-	"positives": 13 + "bait": 16
+small_alert	6.2 s	measured	results/eval/summary.json	"first_alert_s": 6.21	clip 5423095
+light_alert	10.5 s	measured	results/eval/summary.json	"first_alert_s": 10.46	clip 4208220
+bench_runs	50 runs	config	scripts/board/bench.py	50 timed runs	bench.py method
+bench_warm	5 warm-up runs	config	scripts/board/bench.py	5 warm-up runs	bench.py method
+npu_ms	5.59 ms	measured	results/bench_log.csv	s640-trained-npu-default,dfire_s640_w8a8.tflite,htp,default,,50,5.59	bench.py --backend htp
+perf1_ms	3.29 ms	measured	results/bench_log.csv	s640-trained-npu-perf1,dfire_s640_w8a8.tflite,htp,1,,50,3.29	bench.py --backend htp --perf-mode 1
+cpu_threads	8 threads	config	scripts/board/bench.py	default=8	bench.py --threads
+cpu_ms	35.32 ms	measured	results/bench_log.csv	s640-trained-cpu8,dfire_s640_w8a8.tflite,cpu,,8,50,35.32	bench.py --backend cpu --threads 8
+e2e_hud	100 FPS	measured	results/bench/e2e_hud_1/run.json	"fps_end_to_end": 99.7	smoke_app.py, HUD; run 2: 99.9
+e2e_native	159 FPS	measured	results/bench/e2e_native_1/run.json	"fps_end_to_end": 158.8	smoke_app.py --overlay native
+clip_len	40-second	derived	results/bench/e2e_hud_1/run.json	"frames": 1199	1,199 frames at 30 FPS
+hud_ms	7 ms	measured	results/bench/e2e_hud_1/run.json	"overlay_ms_per_frame": 7.19	smoke_app.py, HUD
+cam_fps	30 FPS	estimate	-	-	a typical camera rate, for scale; not measured
+all_13	13 of 13	measured	results/eval/rule_sweep.log	13 of 13	sweep_rules.py: fire and smoke clips alerted, first rule
+fa_5	5 of 16	measured	results/eval/rule_sweep.log	5 of 16	sweep_rules.py: bait false alerts, first rule
+pos_12	12 of 13	measured	results/eval/rule_sweep.log	12 of 13	sweep_rules.py: fire and smoke clips alerted, smoke 8 s or smoke alone
+fa_4	4 of 16	measured	results/eval/rule_sweep.log	4 of 16	sweep_rules.py: bait false alerts, one-change variants
+fa_2	2 of 16	measured	results/eval/rule_sweep.log	2 of 16	sweep_rules.py: bait false alerts, fire alone 8 s + smoke alone 10 s
+frac_85	85%	config	scripts/sweep_rules.py	85% of frames instead of 70%	variant min_fraction=0.85
+slow_85	24.2 s	measured	results/eval/rule_sweep.log	24.2	sweep_rules.py: slowest alert, 85% variant
+slow_new	10.0 s	measured	results/eval/rule_sweep.log	10.0	sweep_rules.py: slowest alert, shipped rule
+smoke_alone	10 seconds	config	scripts/fire_rules.py	smoke_alone_s: float = 10.0	rule default
+fire_alone	8 seconds	config	scripts/fire_rules.py	fire_alone_s: float = 8.0	rule default
+small_len	6 seconds	measured	results/eval/runs/34576404/frames.jsonl	"t": 6.01	last logged frame of clip 34576404
+steam_score	0.84	measured	results/eval/runs/41024231/frames.jsonl	0.839332	logged frame 301, the alert frame of the steam still
+dust_score	0.93	measured	results/eval/runs/31794185/frames.jsonl	0.927297	logged frame 146, the dust tile
+fog_score2	0.81	measured	results/eval/runs/34663220/frames.jsonl	0.810011	logged frame 106, the fog tile
+corr_frac	20%	config	scripts/fire_rules.py	corroborate: float = 0.2	rule default, 0.2 = 20%
+light_score	0.74	measured	results/eval/runs/4208220/frames.jsonl	0.740372	logged frame 349, the traffic light tile
+grid_level	0.35	config	scripts/render_dfire_grid.py	LEVEL = 0.35	display level of the D-Fire grid, the rule's level
+walk_speed	1.5x	config	scripts/render_reel.py	speed=1.5	playback speed of the walkthrough GIF
+media_launch	54 s	measured	results/media.tsv	54.0 s	ffprobe duration of the launch cut, every shape
+media_docs18	18 s	measured	results/media.tsv	18.1 s	ffprobe duration of the catches and bait docs clips
+media_walk	28.7 s	measured	results/media.tsv	28.7 s	ffprobe duration of the walkthrough docs clip
+media_18mb	18 MB	measured	results/media.tsv	18 MB	file size, launch 4:5 and 9:16
+media_25mb	25 MB	measured	results/media.tsv	25 MB	file size, launch 4:3
+media_32mb	32 MB	measured	results/media.tsv	32 MB	file size, launch 16:9
+media_preview	568 KB	measured	results/media.tsv	568 KB	file size, social preview
+mac_data	0.35 s	measured	results/train/mac_timing_nano416.log	mean data wait 0.353s	train.py --max-iters 100 on the M1 Pro
+nvc_same	13 of the 34	derived	results/npu_vs_cpu/per_image.json	-	matched boxes with no edge shift; 16 shift by one step, 4 by two, 1 by four

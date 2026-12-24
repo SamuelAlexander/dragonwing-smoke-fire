@@ -1,0 +1,43 @@
+# internal working files (never public)
+AGENTS.md
+CLAUDE.md
+PLAN.md
+NOTES.md
+HANDOFF.md
+SHOTLIST.md
+.claude/
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+# big or licensed data stays in ~/Datasets
+data/
+datasets/
+# launch kit, launch log and video masters (videos ship as release assets; launch skill)
+media/
+# third-party code cloned by scripts/setup_env.sh
+vendor/
+# training runs (weights, big logs); results/ keeps the small proof files
+runs/
+# research notes for picking clips (internal)
+test-data/candidates.md
+
+# per-clip annotated videos stay on disk (Pexels clips are not redistributed)
+results/eval/runs/*/out.mp4
+
+# per-clip eval logs are proof and stay tracked (the runs/ rule above would hide them)
+!results/eval/runs/
+results/eval/runs/*/out.mp4
+# snapshots of clips marked "eval only, not shown" in test-data/SOURCES.md
+results/eval/runs/4116863/*.jpg
+results/eval/runs/41196020/*.jpg
+results/eval/runs/41456712/*.jpg
+results/eval/runs/39181393/*.jpg
+# a car's number plate is in view
+results/eval/runs/6527496/*.jpg
+results/eval/new_rule_board/6527496/*.jpg
+
+# hero video master: large; the README shows hero.gif (videos ship as release assets)
+images/*.mp4

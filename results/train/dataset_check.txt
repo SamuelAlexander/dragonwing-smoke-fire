@@ -1,0 +1,11 @@
+# D-Fire copy check, 2026-12-10
+# sha256 of the mirror zip (Stevebirth/fire-ulm-dfire, dfire_yolo_20261016.zip):
+a128a072a0b17dc538c4c6660053fa37a5c29bbf6aef1c3b93885127adf51663  dfire_yolo_20261016.zip
+# command: python scripts/dfire_to_coco.py ~/Datasets/d-fire/dfire_yolo --subset 3000
+train {'images': 15499, 'smoke': 8604, 'fire': 10677, 'empty': 7036, 'public': 948, 'dropped': 13}
+train_3000 3000 images 3747 boxes
+val {'images': 1722, 'smoke': 939, 'fire': 1130, 'empty': 797, 'public': 107, 'dropped': 1}
+test {'images': 4306, 'smoke': 2311, 'fire': 2878, 'empty': 2005, 'public': 281, 'dropped': 4}
+total {'images': 21527, 'smoke': 11854, 'fire': 14685, 'empty': 9838, 'public': 1336, 'dropped': 18}
+# D-Fire README: 21,527 images; none 9,838; fire boxes 14,692; smoke boxes 11,865
+# here: 21,527 images; empty 9,838; fire 14,685 + smoke 11,854 + 18 dropped (<1 px) = 26,557 = 14,692 + 11,865

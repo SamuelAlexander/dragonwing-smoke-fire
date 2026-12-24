@@ -1,0 +1,59 @@
+{
+  "event": "alert",
+  "zone": "Whole view",
+  "t": 24.1,
+  "episode_start": 21.1,
+  "duration_s": 3.0,
+  "peak": {
+    "fire": 0.759,
+    "smoke": 0.799
+  },
+  "boxes": [
+    {
+      "label": "fire",
+      "score": 0.564,
+      "box": [
+        0.4224,
+        0.8552,
+        0.0763,
+        0.0417
+      ]
+    },
+    {
+      "label": "fire",
+      "score": 0.517,
+      "box": [
+        0.2171,
+        0.7196,
+        0.0469,
+        0.0521
+      ]
+    },
+    {
+      "label": "fire",
+      "score": 0.513,
+      "box": [
+        0.5104,
+        0.9074,
+        0.0763,
+        0.073
+      ]
+    },
+    {
+      "label": "smoke",
+      "score": 0.568,
+      "box": [
+        0.1173,
+        0.0209,
+        0.8389,
+        0.9074
+      ]
+    }
+  ],
+  "cause": "fire",
+  "fraction": 1.0,
+  "source": "flicker_test.mp4",
+  "camera": "CAM 01",
+  "frame": 722,
+  "snapshot": "alert_01_fire_whole-view.jpg"
+}

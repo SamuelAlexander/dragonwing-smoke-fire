@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# ./verify: the project's pass/fail check, run before every handover.
+#  1. unit tests of the alert rule;
+#  2. every recorded board run under results/ replays to the same events on this machine;
+#  3. the README passes check-prose;
+#  4. every number in the README traces to a file (check-claims, results/claims.tsv);
+#  5. every published image and video carries the corner mark and keeps the v4 brand rules
+#     (check-brand --strict, .brandignore).
+set -euo pipefail
+cd "$(dirname "$0")"
+PY=python3
+[ -x .venv/bin/python ] && PY=.venv/bin/python
+$PY -m unittest discover -s scripts/tests -q
+runs=$(find results -name frames.jsonl -exec dirname {} \; 2>/dev/null | sort)
+if [ -n "$runs" ]; then $PY scripts/replay.py $runs; fi
+if [ -f README.md ] && command -v check-prose > /dev/null; then check-prose README.md; fi
+if [ -f results/claims.tsv ] && command -v check-claims > /dev/null; then check-claims .; fi
+BRAND=$HOME/Projects/studio/bin/check-brand
+if [ -x "$BRAND" ]; then "$BRAND" --strict images media | tail -1; fi
+echo "verify: ok"

@@ -1,0 +1,39 @@
+{
+  "event": "alert",
+  "zone": "Whole view",
+  "t": 5.088,
+  "episode_start": 0.083,
+  "duration_s": 5.0,
+  "peak": {
+    "fire": 0.568,
+    "smoke": 0.836
+  },
+  "boxes": [
+    {
+      "label": "smoke",
+      "score": 0.7,
+      "box": [
+        0.0117,
+        0.0104,
+        0.9797,
+        0.8552
+      ]
+    },
+    {
+      "label": "smoke",
+      "score": 0.583,
+      "box": [
+        0.0997,
+        0.0313,
+        0.4165,
+        0.5423
+      ]
+    }
+  ],
+  "cause": "smoke",
+  "fraction": 1.0,
+  "source": "29702250.mp4",
+  "camera": "CAM 01",
+  "frame": 121,
+  "snapshot": "alert_01_smoke_whole-view.jpg"
+}

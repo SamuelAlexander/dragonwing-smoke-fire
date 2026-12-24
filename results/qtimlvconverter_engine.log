@@ -1,0 +1,14 @@
+# qtimlvconverter's engine in the QIM SDK container the app runs in (qimsdk-smoke), 2026-12-15.
+# smoke_app.py adds qtimlvconverter with no engine property, so it runs on this default: gles, the GPU.
+$ docker exec qimsdk-smoke gst-inspect-1.0 qtimlvconverter | grep -E "^  (Filename|Version)|^  engine" -A4
+  Filename                 /usr/lib/aarch64-linux-gnu/gstreamer-1.0/libgstqtimlvconverter.so
+  Version                  1.0
+  License                  BSD
+  Source module            gst-plugins-qcom
+  Binary package           QTI open-source GStreamer Plug-in for converting from video to ML stream
+  Origin URL               Unknown package origin
+  engine              : Engine backend used for the conversion operations
+                        flags: readable, writable
+                        Enum "GstVideoConverterBackend" Default: 2, "gles"
+                           (0): none             - No backend used
+                           (2): gles             - Use OpenGLES based video converter

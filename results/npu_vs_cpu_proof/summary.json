@@ -1,0 +1,13 @@
+{
+ "model": "nano416_ep2_w8a8.tflite",
+ "images": 20,
+ "conf": 0.3,
+ "nms": 0.5,
+ "cpu": 18,
+ "npu": 16,
+ "matched": 15,
+ "mean_iou": 0.9093,
+ "min_iou": 0.7301,
+ "max_score_diff": 0.0478,
+ "cmd": "scripts/board/npu_vs_cpu.py compare --model models/proof/nano416_ep2_w8a8.tflite --labels models/labels.json --work runs/nvc_proof --conf 0.30 --out results/npu_vs_cpu_proof"
+}

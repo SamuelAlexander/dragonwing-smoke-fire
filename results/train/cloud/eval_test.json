@@ -1,0 +1,12 @@
+{
+ "split": "test.json",
+ "images": 4306,
+ "detections": 55430,
+ "seconds": 27.6,
+ "mAP50_95": 0.451,
+ "mAP50": 0.7867,
+ "AP50_smoke": 0.8433,
+ "AP50_fire": 0.7302,
+ "checkpoint": "runs/s640/best.pth",
+ "epoch": 59
+}

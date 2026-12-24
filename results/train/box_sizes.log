@@ -1,0 +1,3 @@
+command: python scripts/box_sizes.py --split test
+smoke: 2311 boxes, median box 14.27% of the image, 94 (4%) smaller than 32 x 32 px
+fire: 2878 boxes, median box 0.53% of the image, 927 (32%) smaller than 32 x 32 px
