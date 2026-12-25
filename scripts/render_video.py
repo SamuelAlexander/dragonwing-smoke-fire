@@ -130,8 +130,8 @@ def card(shape, kind, title="", sub="", key=None):
         y = text_lines(d, (x0, y + 20), sub, "SemiBold", 40, cw, T.TEXT_2) + 40
         typo.put(d, (x0, y + 2), "Not a certified smoke detector.", "Bold",
                  fit("Not a certified smoke detector.", "Bold", 40, cw), anchor="lc")
-        typo.put(d, (x0, y + 60), "An early warning that adds to one.", "SemiBold",
-                 fit("An early warning that adds to one.", "SemiBold", 34, cw), fill=T.TEXT_2, anchor="lc")
+        typo.put(d, (x0, y + 60), "Use it alongside a certified detector.", "SemiBold",
+                 fit("Use it alongside a certified detector.", "SemiBold", 34, cw), fill=T.TEXT_2, anchor="lc")
         y += 170
         rl = [REPO] if typo.width(REPO, "Bold", 40) <= cw else ["github.com/SamuelAlexander/", "dragonwing-smoke-fire"]
         for ln in rl:
@@ -191,7 +191,7 @@ def main():
     m = lambda f: os.path.join(MEDIA, f)
     cards = {"outro": card(sh, "outro")}
     if a.kind == "launch":
-        cards.update(decides=card(sh, "section", "How it decides", "Detections, a timer, one alert", "decides"),
+        cards.update(decides=card(sh, "section", "How it decides", "Detections, a timer, then an alert", "decides"),
                      fools=card(sh, "section", "What fools it", "Bait clips, and what the rule did", "fools"),
                      numbers=card(sh, "numbers"))
     if a.preview:

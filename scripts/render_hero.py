@@ -189,7 +189,7 @@ def main():
         im = T.ground((W, H), "tall", seed=SEED)
         d = ImageDraw.Draw(im)
         typo.put(d, (hx, hy), "How it decides", "ExtraBold", ts, anchor="lc", spans=[(7, 14, T.ACCENT)])
-        typo.put(d, (hx, hy + int(ts * 1.3)), "Four steps, one board run", "SemiBold", ss, fill=T.TEXT_2, anchor="lc")
+        typo.put(d, (hx, hy + int(ts * 1.3)), "Four steps from a board run", "SemiBold", ss, fill=T.TEXT_2, anchor="lc")
         typo.put(d, (hx, fy + 14), "Boxes and alert from the board's own log.", "SemiBold", 28, fill=T.TEXT_2, anchor="lc")
         typo.put(d, (hx, fy + 50), "Clip: Pexels.", "SemiBold", 28, fill=T.TEXT_2, anchor="lc")
         if a.shape == "9x16":                            # inside the safe zone, on the footer's right

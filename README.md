@@ -49,7 +49,7 @@ On a phone: [the same diagram for a narrow screen](images/how-it-works-phone.png
 |---|---|
 | Dragonwing IQ-9075 EVK | Set up with Ubuntu 24.04: https://dragonwingdocs.qualcomm.com/Ubuntu/devices/iq9075-evk/set-up-the-device |
 | A computer with Python 3.11, `uv` and `ffmpeg` | For data preparation, export and the rule replay. Training on it is possible but slow (Step 2) |
-| A rented GPU, optional | This guide used one RunPod RTX 4090 through `runpodctl` (https://github.com/runpod/runpodctl), with an API key set by `runpodctl doctor` and the SSH key it creates. Any CUDA machine runs `scripts/cloud/pod_train.sh` |
+| A rented GPU, optional | This guide used a RunPod RTX 4090 through `runpodctl` (https://github.com/runpod/runpodctl), with an API key set by `runpodctl doctor` and the SSH key it creates. Any CUDA machine runs `scripts/cloud/pod_train.sh` |
 | Qualcomm AI Hub account | Free (https://aihub.qualcomm.com). After Step 1, save your API token with `.venv/bin/qai-hub configure --api_token YOUR_TOKEN` |
 | D-Fire dataset | 21,527 images, about 3 GB. The collection is CC0-1.0, but rights in the images vary (see License) (https://github.com/gaiasd/DFireDataset) |
 | IMSDK 2.1 container | Qualcomm's QIM SDK Python image on the board, about 4 GB (Step 5) |
@@ -269,7 +269,7 @@ On 29 Pexels clips, run on the board with the first rule, fire 3 s and smoke 5 s
 | Clips | Count | Alerted | Time to alert |
 |---|---|---|---|
 | Fire (buildings, wildfire, small flames) | 7 | 7 | 3.0 s on six, 6.2 s on a small flame |
-| Smoke (plumes, wildfire, a small fire, a building) | 6 | 6 | 5.0 s (one building clip alerted on fire at 3.0 s) |
+| Smoke (plumes, wildfire, a small fire, a building) | 6 | 6 | 5.0 s (the building clip alerted on fire at 3.0 s) |
 | Bait (steam, fog, dust, clouds, sunsets, a lava lamp, autumn leaves, headlights, a traffic light, red clothing) | 15 | 5 | |
 | Welding sparks | 1 | 0 | |
 
