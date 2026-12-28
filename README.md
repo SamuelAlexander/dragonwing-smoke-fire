@@ -52,7 +52,7 @@ On a phone: [the same diagram for a narrow screen](images/how-it-works-phone.png
 | A rented GPU, optional | This guide used a RunPod RTX 4090 through `runpodctl` (https://github.com/runpod/runpodctl), with an API key set by `runpodctl doctor` and the SSH key it creates. Any CUDA machine runs `scripts/cloud/pod_train.sh` |
 | Qualcomm AI Hub account | Free (https://aihub.qualcomm.com). After Step 1, save your API token with `.venv/bin/qai-hub configure --api_token YOUR_TOKEN` |
 | D-Fire dataset | 21,527 images, about 3 GB. The collection is CC0-1.0, but rights in the images vary (see License) (https://github.com/gaiasd/DFireDataset) |
-| IMSDK 2.1 container | Qualcomm's QIM SDK Python image on the board, about 4 GB (Step 5) |
+| IMSDK 2.1 container | Qualcomm's QIM SDK Python image on the board, a 1 GB download, about 4 GB on disk (Step 5) |
 | An MQTT broker | `mosquitto` on the board is enough |
 
 ## Step 1: get the code and the data
@@ -142,7 +142,7 @@ Gotcha: `qtimlvconverter` letterboxes into the top-left corner and pads with bla
 
 ## Step 5: set up the board
 
-On the board, install Docker and the MQTT broker, and add Qualcomm's device and environment files, which tell Docker what the container may use (NPU, GPU, video codec). They come from Qualcomm's Docker page (https://imsdkdocs.qualcomm.com/advanced/docker):
+On the board, install Docker and the MQTT broker, and add Qualcomm's device and environment files, which tell Docker what the container may use (NPU, GPU, video codec). They come from an earlier version of Qualcomm's Docker page (https://imsdkdocs.qualcomm.com/archives/2.0.0/advanced/docker); the current page no longer lists the environment file:
 
 ```bash
 sudo apt update && sudo apt install docker.io qcom-fastrpc1 mosquitto mosquitto-clients python3-venv curl
@@ -161,7 +161,7 @@ On your computer, copy the repository and the compiled model to the board (the s
 bash scripts/sync_board.sh
 ```
 
-Back on the board, make a Python environment, then pull the container (about 4 GB) and start it:
+Back on the board, make a Python environment, then pull the container (a 1 GB download, about 4 GB on disk) and start it:
 
 ```bash
 cd ~/projects/dragonwing-smoke-fire
@@ -211,16 +211,18 @@ Gotcha: the tensor buffer IMSDK hands to the model can be bigger than the image 
 
 ## Step 7: run the alert app on a video
 
+In a terminal on the board, start watching the messages. The run is short and old messages aren't kept, so do this first:
+
+```bash
+mosquitto_sub -h 127.0.0.1 -t 'smokefire/#' -v
+```
+
+Then run the app in another terminal on the board:
+
 ```bash
 docker exec -w /home/qimsdk/smoke-fire qimsdk-smoke python3 scripts/smoke_app.py \
   --input test-data/clips/5622766.mp4 --output runs/demo/out.mp4 --events runs/demo \
   --model models/dfire_s640/dfire_s640_w8a8.tflite --mqtt 127.0.0.1
-```
-
-In another terminal on the board, watch the messages:
-
-```bash
-mosquitto_sub -h 127.0.0.1 -t 'smokefire/#' -v
 ```
 
 Each run writes `events.jsonl` (suspect, alert, clear, dismissed), one JSON file and one snapshot per alert, `frames.jsonl` (every detection on every frame, with the zone's state) and `run.json`. Watch a part of the frame with `--zone NAME x1,y1,x2,y2,...` in frame fractions; repeat it for more zones.

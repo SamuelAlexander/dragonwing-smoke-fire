@@ -86,3 +86,4 @@ media_32mb	32 MB	measured	results/media.tsv	32 MB	file size, launch 16:9
 media_preview	568 KB	measured	results/media.tsv	568 KB	file size, social preview
 mac_data	0.35 s	measured	results/train/mac_timing_nano416.log	mean data wait 0.353s	train.py --max-iters 100 on the M1 Pro
 nvc_same	13 of the 34	derived	results/npu_vs_cpu/per_image.json	-	matched boxes with no edge shift; 16 shift by one step, 4 by two, 1 by four
+dl_size	1 GB	estimate	-	-	download size of qimsdk-python:2.1.0: its layers add up to 1,028,457,914 bytes in the registry's manifest, 28 Dec 2026
