@@ -145,7 +145,7 @@ Gotcha: `qtimlvconverter` letterboxes into the top-left corner and pads with bla
 On the board, install Docker and the MQTT broker, and add Qualcomm's device and environment files, which tell Docker what the container may use (NPU, GPU, video codec). They come from Qualcomm's Docker page (https://imsdkdocs.qualcomm.com/advanced/docker):
 
 ```bash
-sudo apt update && sudo apt install docker.io mosquitto mosquitto-clients python3-venv curl
+sudo apt update && sudo apt install docker.io qcom-fastrpc1 mosquitto mosquitto-clients python3-venv curl
 sudo usermod -aG docker $USER    # log out and in again to apply
 sudo mkdir -p /etc/cdi /etc/docker/env
 BASE=https://git.codelinaro.org/clo/le/sdk-tools/-/raw/fcc71f5f12791f77d8174cb5772eab6c785578d7/qimsdk-debian
